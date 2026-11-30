@@ -1,0 +1,50 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"fase": {
+"muren": [
+"fase__muren.jpg",
+0,
+0,
+1120,
+770
+],
+"verdieping": [
+"fase__verdieping.jpg",
+0,
+0,
+1120,
+770
+],
+"dak": [
+"fase__dak.jpg",
+0,
+0,
+1120,
+770
+],
+"ramen": [
+"fase__ramen.jpg",
+0,
+0,
+1120,
+770
+],
+"af": [
+"fase__af.jpg",
+0,
+0,
+1120,
+770
+]
+}
+},
+"order": [
+"fase"
+],
+"def": {
+"fase": "fundering"
+},
+"base": "base.jpg"
+}

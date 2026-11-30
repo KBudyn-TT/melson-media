@@ -1,0 +1,43 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"fase": {
+"leidingen": [
+"fase__leidingen.jpg",
+0,
+0,
+1120,
+770
+],
+"voorzetwand": [
+"fase__voorzetwand.jpg",
+0,
+0,
+1120,
+770
+],
+"tegels": [
+"fase__tegels.jpg",
+0,
+0,
+1120,
+770
+],
+"afgewerkt": [
+"fase__afgewerkt.jpg",
+0,
+0,
+1120,
+770
+]
+}
+},
+"order": [
+"fase"
+],
+"def": {
+"fase": "ruw"
+},
+"base": "base.jpg"
+}

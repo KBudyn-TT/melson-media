@@ -1,0 +1,36 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"fase": {
+"isolatie": [
+"fase__isolatie.jpg",
+0,
+0,
+1120,
+770
+],
+"gevelsteen": [
+"fase__gevelsteen.jpg",
+0,
+0,
+1120,
+770
+],
+"binnenafwerking": [
+"fase__binnenafwerking.jpg",
+0,
+0,
+1120,
+770
+]
+}
+},
+"order": [
+"fase"
+],
+"def": {
+"fase": "binnenblad"
+},
+"base": "base.jpg"
+}

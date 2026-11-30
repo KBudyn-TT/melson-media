@@ -1,0 +1,43 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"fase": {
+"pleisteren": [
+"fase__pleisteren.jpg",
+0,
+0,
+1120,
+770
+],
+"droog": [
+"fase__droog.jpg",
+0,
+0,
+1120,
+770
+],
+"schuren": [
+"fase__schuren.jpg",
+0,
+0,
+1120,
+770
+],
+"geschilderd": [
+"fase__geschilderd.jpg",
+0,
+0,
+1120,
+770
+]
+}
+},
+"order": [
+"fase"
+],
+"def": {
+"fase": "ruw"
+},
+"base": "base.jpg"
+}

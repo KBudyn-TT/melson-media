@@ -1,0 +1,43 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"fase": {
+"strippen": [
+"fase__strippen.jpg",
+0,
+0,
+1120,
+770
+],
+"technieken": [
+"fase__technieken.jpg",
+0,
+0,
+1120,
+770
+],
+"pleisteren": [
+"fase__pleisteren.jpg",
+0,
+0,
+1120,
+770
+],
+"na": [
+"fase__na.jpg",
+0,
+0,
+1120,
+770
+]
+}
+},
+"order": [
+"fase"
+],
+"def": {
+"fase": "voor"
+},
+"base": "base.jpg"
+}

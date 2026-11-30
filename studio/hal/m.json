@@ -1,0 +1,86 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"plint": {
+"hout": [
+"plint__hout.webp",
+0,
+446,
+629,
+278
+],
+"zwart": [
+"plint__zwart.webp",
+0,
+446,
+629,
+278
+]
+},
+"deur": {
+"hout": [
+"deur__hout.webp",
+156,
+203,
+119,
+378
+],
+"zwart": [
+"deur__zwart.webp",
+156,
+203,
+119,
+378
+],
+"salie": [
+"deur__salie.webp",
+156,
+203,
+119,
+378
+]
+},
+"trap": {
+"dicht": [
+"trap__dicht.webp",
+602,
+86,
+481,
+630
+],
+"zwevend": [
+"trap__zwevend.webp",
+602,
+86,
+481,
+630
+],
+"staal": [
+"trap__staal.webp",
+602,
+86,
+481,
+630
+],
+"steen": [
+"trap__steen.webp",
+602,
+86,
+481,
+630
+]
+}
+},
+"order": [
+"plint",
+"deur",
+"trap"
+],
+"def": {
+"plint": "wit",
+"deur": "wit",
+"trap": "staal"
+},
+"base": "base.jpg"
+}

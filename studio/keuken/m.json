@@ -1,0 +1,164 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"front": {
+"eik": [
+"front__eik.webp",
+287,
+179,
+833,
+583
+],
+"zwart": [
+"front__zwart.webp",
+287,
+179,
+833,
+583
+],
+"salie": [
+"front__salie.webp",
+287,
+179,
+833,
+583
+],
+"greige": [
+"front__greige.webp",
+287,
+179,
+833,
+583
+],
+"notelaar": [
+"front__notelaar.webp",
+287,
+179,
+833,
+583
+]
+},
+"blad": {
+"marmer": [
+"blad__marmer.webp",
+224,
+373,
+896,
+167
+],
+"zwart": [
+"blad__zwart.webp",
+224,
+373,
+896,
+167
+],
+"eik": [
+"blad__eik.webp",
+224,
+373,
+896,
+167
+],
+"beton": [
+"blad__beton.webp",
+224,
+373,
+896,
+167
+]
+},
+"spat": {
+"zellige": [
+"spat__zellige.webp",
+526,
+297,
+273,
+104
+],
+"glas": [
+"spat__glas.webp",
+526,
+297,
+273,
+104
+],
+"terra": [
+"spat__terra.webp",
+526,
+297,
+273,
+104
+]
+},
+"kraan": {
+"zwart": [
+"kraan__zwart.webp",
+921,
+342,
+17,
+77
+],
+"messing": [
+"kraan__messing.webp",
+921,
+342,
+17,
+77
+],
+"rvs": [
+"kraan__rvs.webp",
+921,
+342,
+17,
+77
+]
+},
+"vloer": {
+"visgraat": [
+"vloer__visgraat.webp",
+0,
+513,
+1120,
+257
+],
+"tegel": [
+"vloer__tegel.webp",
+0,
+513,
+1120,
+257
+],
+"beton": [
+"vloer__beton.webp",
+0,
+513,
+1120,
+257
+],
+"donker": [
+"vloer__donker.webp",
+0,
+513,
+1120,
+257
+]
+}
+},
+"order": [
+"front",
+"blad",
+"spat",
+"kraan",
+"vloer"
+],
+"def": {
+"front": "wit",
+"blad": "composiet",
+"spat": "metro",
+"kraan": "chroom",
+"vloer": "eik"
+},
+"base": "base.jpg"
+}
