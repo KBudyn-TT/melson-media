@@ -1,0 +1,136 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"wand": {
+"groot": [
+"wand__groot.webp",
+0,
+0,
+1120,
+770
+],
+"zellige": [
+"wand__zellige.webp",
+0,
+0,
+1120,
+770
+],
+"marmer": [
+"wand__marmer.webp",
+0,
+0,
+1120,
+770
+],
+"terra": [
+"wand__terra.webp",
+0,
+0,
+1120,
+770
+]
+},
+"vloer": {
+"beton": [
+"vloer__beton.webp",
+0,
+511,
+1072,
+259
+],
+"terrazzo": [
+"vloer__terrazzo.webp",
+0,
+511,
+1072,
+259
+],
+"hout": [
+"vloer__hout.webp",
+0,
+511,
+1072,
+259
+]
+},
+"meubel": {
+"wit": [
+"meubel__wit.webp",
+355,
+404,
+227,
+130
+],
+"zwart": [
+"meubel__zwart.webp",
+355,
+404,
+227,
+130
+],
+"salie": [
+"meubel__salie.webp",
+355,
+404,
+227,
+130
+]
+},
+"kraan": {
+"zwart": [
+"kraan__zwart.webp",
+154,
+219,
+563,
+173
+],
+"messing": [
+"kraan__messing.webp",
+154,
+219,
+563,
+173
+],
+"rvs": [
+"kraan__rvs.webp",
+154,
+219,
+563,
+173
+]
+},
+"douche": {
+"inloop": [
+"douche__inloop.webp",
+645,
+0,
+389,
+722
+],
+"bad": [
+"douche__bad.webp",
+582,
+482,
+514,
+288
+]
+}
+},
+"order": [
+"wand",
+"vloer",
+"meubel",
+"kraan",
+"douche"
+],
+"def": {
+"wand": "metro",
+"vloer": "antr",
+"meubel": "eik",
+"kraan": "chroom",
+"douche": "inloop"
+},
+"base": "base.jpg"
+}

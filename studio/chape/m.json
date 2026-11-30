@@ -1,0 +1,50 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"fase": {
+"leidingen": [
+"fase__leidingen.jpg",
+0,
+0,
+1120,
+770
+],
+"uitvullaag": [
+"fase__uitvullaag.jpg",
+0,
+0,
+1120,
+770
+],
+"vloerverwarming": [
+"fase__vloerverwarming.jpg",
+0,
+0,
+1120,
+770
+],
+"chape": [
+"fase__chape.jpg",
+0,
+0,
+1120,
+770
+],
+"afwerking": [
+"fase__afwerking.jpg",
+0,
+0,
+1120,
+770
+]
+}
+},
+"order": [
+"fase"
+],
+"def": {
+"fase": "draagvloer"
+},
+"base": "base.jpg"
+}

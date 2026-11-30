@@ -1,0 +1,328 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"boven": {
+"grijs": [
+"boven__grijs.webp",
+285,
+144,
+526,
+68
+],
+"zand": [
+"boven__zand.webp",
+285,
+144,
+526,
+68
+],
+"hout": [
+"boven__hout.webp",
+285,
+144,
+526,
+68
+],
+"zwart-hout": [
+"boven__zwart-hout.webp",
+285,
+144,
+526,
+68
+],
+"baksteen": [
+"boven__baksteen.webp",
+285,
+144,
+526,
+68
+]
+},
+"lamel": {
+"zwart": [
+"lamel__zwart.webp",
+708,
+188,
+105,
+128
+],
+"alu": [
+"lamel__alu.webp",
+708,
+188,
+105,
+128
+]
+},
+"deur": {
+"antr": [
+"deur__antr.webp",
+265,
+337,
+9,
+91
+],
+"oker": [
+"deur__oker.webp",
+265,
+337,
+9,
+91
+],
+"groen": [
+"deur__groen.webp",
+265,
+337,
+9,
+91
+],
+"zwart": [
+"deur__zwart.webp",
+265,
+337,
+9,
+91
+]
+},
+"veranda": {
+"opaal": [
+"veranda__opaal.webp",
+341,
+328,
+387,
+58
+],
+"vol": [
+"veranda__vol.webp",
+341,
+328,
+387,
+58
+]
+},
+"vprofiel": {
+"zwart": [
+"vprofiel__zwart.webp",
+336,
+328,
+400,
+214
+],
+"wit": [
+"vprofiel__wit.webp",
+336,
+328,
+400,
+214
+]
+},
+"oprit": {
+"antr": [
+"oprit__antr.webp",
+0,
+433,
+341,
+337
+],
+"keper": [
+"oprit__keper.webp",
+0,
+433,
+341,
+337
+],
+"grind": [
+"oprit__grind.webp",
+0,
+433,
+341,
+337
+],
+"beton": [
+"oprit__beton.webp",
+0,
+433,
+341,
+337
+]
+},
+"terras": {
+"keramiek": [
+"terras__keramiek.webp",
+338,
+453,
+401,
+96
+],
+"blauwsteen": [
+"terras__blauwsteen.webp",
+338,
+453,
+401,
+96
+],
+"composiet": [
+"terras__composiet.webp",
+338,
+453,
+401,
+96
+]
+},
+"hek": {
+"zwart": [
+"hek__zwart.webp",
+48,
+494,
+1072,
+276
+],
+"wit": [
+"hek__wit.webp",
+48,
+494,
+1072,
+276
+],
+"corten": [
+"hek__corten.webp",
+48,
+494,
+1072,
+276
+]
+},
+"aanbouw": {
+"plat": [
+"aanbouw__plat.webp",
+133,
+325,
+195,
+179
+],
+"hout": [
+"aanbouw__hout.webp",
+133,
+325,
+195,
+179
+]
+},
+"gevel": {
+"rood": [
+"gevel__rood.webp",
+248,
+314,
+525,
+166
+],
+"bruin": [
+"gevel__bruin.webp",
+248,
+314,
+525,
+166
+],
+"grijs": [
+"gevel__grijs.webp",
+248,
+314,
+525,
+166
+],
+"wit": [
+"gevel__wit.webp",
+248,
+314,
+525,
+166
+],
+"geschilderd-wit": [
+"gevel__geschilderd-wit.webp",
+248,
+314,
+525,
+166
+],
+"geschilderd-grijs": [
+"gevel__geschilderd-grijs.webp",
+248,
+314,
+525,
+166
+],
+"geschilderd-zwart": [
+"gevel__geschilderd-zwart.webp",
+248,
+314,
+525,
+166
+],
+"crepi": [
+"gevel__crepi.webp",
+248,
+314,
+525,
+166
+]
+},
+"ramen": {
+"zwart": [
+"ramen__zwart.webp",
+294,
+191,
+456,
+283
+],
+"wit": [
+"ramen__wit.webp",
+294,
+191,
+456,
+283
+],
+"brons": [
+"ramen__brons.webp",
+294,
+191,
+456,
+283
+],
+"hout": [
+"ramen__hout.webp",
+294,
+191,
+456,
+283
+]
+}
+},
+"order": [
+"gevel",
+"boven",
+"lamel",
+"ramen",
+"deur",
+"veranda",
+"vprofiel",
+"oprit",
+"terras",
+"hek",
+"aanbouw"
+],
+"def": {
+"gevel": "antr",
+"boven": "wit",
+"lamel": "hout",
+"ramen": "antr",
+"deur": "hout",
+"veranda": "glas",
+"vprofiel": "antr",
+"oprit": "grijs",
+"terras": "hout",
+"hek": "antr",
+"aanbouw": ""
+},
+"base": "base.jpg"
+}
