@@ -1,0 +1,43 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"fase": {
+"sleuven": [
+"fase__sleuven.jpg",
+0,
+0,
+1120,
+770
+],
+"bedraden": [
+"fase__bedraden.jpg",
+0,
+0,
+1120,
+770
+],
+"pleisteren": [
+"fase__pleisteren.jpg",
+0,
+0,
+1120,
+770
+],
+"afgewerkt": [
+"fase__afgewerkt.jpg",
+0,
+0,
+1120,
+770
+]
+}
+},
+"order": [
+"fase"
+],
+"def": {
+"fase": "ruw"
+},
+"base": "base.jpg"
+}

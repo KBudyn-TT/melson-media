@@ -1,0 +1,164 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"dak": {
+"groen": [
+"dak__groen.webp",
+313,
+209,
+564,
+217
+],
+"grind": [
+"dak__grind.webp",
+313,
+209,
+564,
+217
+]
+},
+"dakrand": {
+"zwart": [
+"dakrand__zwart.webp",
+277,
+196,
+603,
+341
+],
+"zink": [
+"dakrand__zink.webp",
+277,
+196,
+603,
+341
+]
+},
+"boven": {
+"grijs": [
+"boven__grijs.webp",
+311,
+201,
+567,
+218
+],
+"zand": [
+"boven__zand.webp",
+311,
+201,
+567,
+218
+],
+"hout": [
+"boven__hout.webp",
+311,
+201,
+567,
+218
+],
+"zwart-hout": [
+"boven__zwart-hout.webp",
+311,
+201,
+567,
+218
+],
+"baksteen": [
+"boven__baksteen.webp",
+311,
+201,
+567,
+218
+]
+},
+"extra": {
+"pv": [
+"extra__pv.webp",
+385,
+248,
+316,
+93
+],
+"koepel": [
+"extra__koepel.webp",
+610,
+219,
+39,
+27
+]
+},
+"gevel": {
+"rood": [
+"gevel__rood.webp",
+280,
+386,
+538,
+271
+],
+"bruin": [
+"gevel__bruin.webp",
+280,
+386,
+538,
+271
+],
+"grijs": [
+"gevel__grijs.webp",
+280,
+386,
+538,
+271
+],
+"wit": [
+"gevel__wit.webp",
+280,
+386,
+538,
+271
+],
+"geschilderd-wit": [
+"gevel__geschilderd-wit.webp",
+280,
+386,
+538,
+271
+],
+"geschilderd-grijs": [
+"gevel__geschilderd-grijs.webp",
+280,
+386,
+538,
+271
+],
+"geschilderd-zwart": [
+"gevel__geschilderd-zwart.webp",
+280,
+386,
+538,
+271
+],
+"crepi": [
+"gevel__crepi.webp",
+280,
+386,
+538,
+271
+]
+}
+},
+"order": [
+"dak",
+"dakrand",
+"boven",
+"gevel",
+"extra"
+],
+"def": {
+"dak": "epdm",
+"dakrand": "antr",
+"boven": "wit",
+"gevel": "antr",
+"extra": ""
+},
+"base": "base.jpg"
+}

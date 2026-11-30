@@ -1,0 +1,50 @@
+{
+"w": 1120,
+"h": 770,
+"slots": {
+"fase": {
+"profielen": [
+"fase__profielen.jpg",
+0,
+0,
+1120,
+770
+],
+"isolatie": [
+"fase__isolatie.jpg",
+0,
+0,
+1120,
+770
+],
+"platen": [
+"fase__platen.jpg",
+0,
+0,
+1120,
+770
+],
+"naden": [
+"fase__naden.jpg",
+0,
+0,
+1120,
+770
+],
+"geschilderd": [
+"fase__geschilderd.jpg",
+0,
+0,
+1120,
+770
+]
+}
+},
+"order": [
+"fase"
+],
+"def": {
+"fase": "muur"
+},
+"base": "base.jpg"
+}
