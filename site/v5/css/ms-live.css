@@ -3,8 +3,8 @@
 html body #kk .hd.hd.dark.solid::before,html body .kk .hd.hd.dark.solid::before{background:rgba(20,24,22,.94)!important;box-shadow:0 1px 0 rgba(243,239,230,.08)!important;opacity:1!important;-webkit-backdrop-filter:blur(14px) saturate(1.2)!important;backdrop-filter:blur(14px) saturate(1.2)!important}
 html body #kk .hd.hd.dark.solid:not(.mopen),html body .kk .hd.hd.dark.solid:not(.mopen){background:transparent!important}
 @media (max-width:900px),(hover:none){
- html body #kk .hd.hd.dark.solid::before,html body .kk .hd.hd.dark.solid::before{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(20,24,22,.97)!important}
- html body #kk .hd.solid:not(.dark)::before,html body .kk .hd.solid:not(.dark)::before{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(243,241,236,.97)!important}
+ html body #kk .hd.hd.dark.solid::before,html body .kk .hd.hd.dark.solid::before{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:#141816!important}
+ html body #kk .hd.solid:not(.dark)::before,html body .kk .hd.solid:not(.dark)::before{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:#F3F1EC!important}
  /* materialen-band: geen schuin-effect per frame tijdens scrollen (gsm schilderde anders te laat = wit scherm) */
  html body #kk #lint{--sk:0!important;contain:paint}
  html body #kk .lint__row--a .mt,html body #kk .lint__row--a .chip,html body #kk .lint__row--b .wd i{transition:none!important}
@@ -16,5 +16,15 @@ html body #kk .hd.hd.dark.solid:not(.mopen),html body .kk .hd.hd.dark.solid:not(
 @keyframes msLintA{from{translate:0 0}to{translate:-33.3333% 0}}
 @keyframes msLintB{from{translate:-25% 0}to{translate:0 0}}
 @media (prefers-reduced-motion:reduce){html body #kk .lint__tr{animation:none!important}}
+/* 28/12 · taalknop: altijd leesbaar, ook op lichte stukken */
+html body #kk .hd .ms-lng,html body .kk .hd .ms-lng{color:#F3EFE6!important;background:rgba(20,24,22,.9)!important;box-shadow:inset 0 0 0 1px rgba(243,239,230,.18)!important}
+html body #kk .hd:not(.dark) .ms-lng,html body .kk .hd:not(.dark) .ms-lng{color:#1F2421!important;background:rgba(255,255,255,.92)!important;box-shadow:inset 0 0 0 1.5px rgba(31,36,33,.35)!important}
+html body #kk .hd .ms-lng svg,html body .kk .hd .ms-lng svg{stroke:currentColor!important}
+html body #kk .hd .ms-lng>span,html body .kk .hd .ms-lng>span{color:inherit!important}
+html body #kk .hd .ms-lng .ms-lng-m,html body .kk .hd .ms-lng .ms-lng-m{background:#1B1F1D!important;box-shadow:0 18px 40px -18px rgba(0,0,0,.6),inset 0 0 0 1px rgba(243,239,230,.1)!important}
+html body #kk .hd .ms-lng .ms-lng-m button,html body .kk .hd .ms-lng .ms-lng-m button{color:#F3EFE6!important;background:transparent!important;opacity:1!important}
+html body #kk .hd .ms-lng .ms-lng-m button b,html body .kk .hd .ms-lng .ms-lng-m button b{color:#E2A23B!important}
+html body #kk .hd .ms-lng .ms-lng-m button.on,html body .kk .hd .ms-lng .ms-lng-m button.on{background:rgba(226,162,59,.14)!important}
+@media (max-width:900px){html body #kk #voor-wie{padding-top:56px!important}}
 /* contrast: link "Lees de bouwgidsen" */
 html body .sv-gl{color:#5C615C!important}
