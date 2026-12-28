@@ -26,5 +26,16 @@ html body #kk .hd .ms-lng .ms-lng-m button,html body .kk .hd .ms-lng .ms-lng-m b
 html body #kk .hd .ms-lng .ms-lng-m button b,html body .kk .hd .ms-lng .ms-lng-m button b{color:#E2A23B!important}
 html body #kk .hd .ms-lng .ms-lng-m button.on,html body .kk .hd .ms-lng .ms-lng-m button.on{background:rgba(226,162,59,.14)!important}
 @media (max-width:900px){html body #kk #voor-wie{padding-top:56px!important}}
+/* 28/12 · gsm: geen "inschuif"-effect bij scrollen -> geen lege ruimte meer terwijl je scrolt */
+@media (max-width:900px),(hover:none){
+ html body #kk .split .ch{opacity:1!important;transform:none!important;transition:none!important}
+ html body #kk .head .lead{opacity:1!important;transform:none!important}
+ html body #kk .head .lead::before{transform:none!important}
+ html body #kk .fade{opacity:1!important;transform:none!important}
+ html body .ms-rv{opacity:1!important;transform:none!important;transition:none!important}
+ html body .sv-io{opacity:1!important;transform:none!important;transition:none!important}
+ html body .sv-io h2.kd-h{clip-path:none!important;transform:none!important}
+ html body .sv-io .kd-h mark::before{transform:rotate(-1.2deg)!important}
+}
 /* contrast: link "Lees de bouwgidsen" */
 html body .sv-gl{color:#5C615C!important}
