@@ -8,7 +8,13 @@ html body #kk .hd.hd.dark.solid:not(.mopen),html body .kk .hd.hd.dark.solid:not(
  /* materialen-band: geen schuin-effect per frame tijdens scrollen (gsm schilderde anders te laat = wit scherm) */
  html body #kk #lint{--sk:0!important;contain:paint}
  html body #kk .lint__row--a .mt,html body #kk .lint__row--a .chip,html body #kk .lint__row--b .wd i{transition:none!important}
- html body #kk .lint__tr{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+ /* gsm: band schuift via CSS-animatie (GPU) i.p.v. JS per frame -> iPhone tekent niet meer te laat */
+ html body #kk .lint__tr{transform:none!important;will-change:translate;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+ html body #kk .lint__row--a .lint__tr{animation:msLintA 46s linear infinite}
+ html body #kk .lint__row--b .lint__tr{animation:msLintB 54s linear infinite}
 }
+@keyframes msLintA{from{translate:0 0}to{translate:-33.3333% 0}}
+@keyframes msLintB{from{translate:-25% 0}to{translate:0 0}}
+@media (prefers-reduced-motion:reduce){html body #kk .lint__tr{animation:none!important}}
 /* contrast: link "Lees de bouwgidsen" */
 html body .sv-gl{color:#5C615C!important}
