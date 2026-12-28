@@ -42,5 +42,14 @@ html body #kk .hd .ms-lng .ms-lng-m button.on,html body .kk .hd .ms-lng .ms-lng-
  html body #kk #bouw .mh__rule{translate:0 16px}
  html body #kk #bouw .mh__pct{display:none!important}
 }
+/* 28/12 · gsm-hero video: zolang ze nog niet speelt geen donker beeld */
+html body #kk #mhV.ms-wait{filter:none!important}
+/* 28/12 · Droomhuis Studio: melding gsm */
+.ms-dev-note{display:flex;gap:12px;align-items:flex-start;max-width:520px;margin:18px auto 0;padding:14px 16px;border-radius:16px;background:#1F2421;color:#F3EFE6;text-align:left;box-shadow:0 14px 30px -18px rgba(0,0,0,.5)}
+.ms-dev-note svg{flex:none;color:#E2A23B;margin-top:1px}
+.ms-dev-note p{margin:0;font-size:14.5px;line-height:1.5;color:#F3EFE6}
+.ms-dev-note b{color:#E2A23B;font-weight:700}
+.ms-dev-note--app{margin:0 0 14px;max-width:none}
+@media (min-width:768px){.ms-dev-note{display:none!important}}
 /* contrast: link "Lees de bouwgidsen" */
 html body .sv-gl{color:#5C615C!important}
