@@ -17,4 +17,25 @@ function vis(){var r=sec.getBoundingClientRect();return r.top<innerHeight*.7&&r.
 function go(){if(started||v.ended)return;if(Date.now()-t0>20000)return;if(v.readyState>=2&&v.paused&&vis()){try{v.muted=true;v.playbackRate=.62}catch(e){}var p=v.play();started=1;if(p&&p.catch)p.catch(function(){started=0})}}
 ['loadeddata','canplay','canplaythrough'].forEach(function(e){v.addEventListener(e,function(){setTimeout(go,60)})});
 var iv=setInterval(function(){go();if(started||Date.now()-t0>20000)clearInterval(iv)},250);
+/* iPhone in energiebesparingsmodus blokkeert autoplay: dan starten we bij de eerste aanraking, en tonen we tot dan een normaal (niet donker) beeld */
+v.classList.add('ms-wait');v.addEventListener('playing',function(){v.classList.remove('ms-wait');off()});
+v.addEventListener('pause',function(){if(!v.ended&&v.currentTime<.2)v.classList.add('ms-wait')});
+function kick(){if(!v.paused||v.ended)return;try{v.muted=true;v.playbackRate=.62}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(){})}
+var EV=['touchstart','touchend','pointerdown','click','keydown'];function off(){EV.forEach(function(e){document.removeEventListener(e,kick,true)})}
+EV.forEach(function(e){document.addEventListener(e,kick,{capture:true,passive:true})});
+}catch(e){}})();
+
+/* 28/12 · Droomhuis Studio: op gsm melden dat de 3D-studio het best werkt op computer of tablet */
+(function(){try{
+if(!/droomhuis-studio/.test(location.pathname)||innerWidth>=768)return;
+function note(cls){var d=document.createElement('div');d.className='ms-dev-note '+cls;d.setAttribute('role','note');
+d.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>'+
+'<p><b><span data-ln="nl">Tip:</span><span data-ln="fr">Astuce :</span><span data-ln="en">Tip:</span></b> '+
+'<span data-ln="nl">de 3D-studio werkt het best op een computer of tablet. Op een gsm is het scherm te klein om vlot te ontwerpen.</span>'+
+'<span data-ln="fr">le studio 3D fonctionne au mieux sur ordinateur ou tablette. Sur smartphone, l\u2019\u00e9cran est trop petit pour concevoir confortablement.</span>'+
+'<span data-ln="en">the 3D studio works best on a computer or tablet. On a phone the screen is too small to design comfortably.</span></p>';return d}
+function put(){if(document.querySelector('.ms-dev-note'))return;
+var a=document.querySelector('a[href*="studio-app"]');var row=a&&a.parentElement;if(row&&row.parentElement)row.parentElement.insertBefore(note('ms-dev-note--hero'),row.nextSibling);
+var w=document.querySelector('#studio-app .dhs-wrap');if(w)w.insertBefore(note('ms-dev-note--app'),w.firstChild)}
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',put);else put();
 }catch(e){}})();
