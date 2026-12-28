@@ -1,0 +1,118 @@
+/* MELSON 3D-studio */
+.ms3 .ms3-cv{position:relative;aspect-ratio:16/11;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#B9CAD3 0%,#DCE3E2 55%,#E9E6DE 100%)}
+.ms3.ms3--in .ms3-cv{background:radial-gradient(120% 90% at 50% 20%,#F1EDE6,#CFC8BC)}
+.ms3 .ms3-cv canvas.ms3-gl{position:absolute;inset:0;width:100%!important;height:100%!important;aspect-ratio:auto!important;background:transparent!important;border-radius:0!important;cursor:grab;display:block}
+.ms3 .ms3-cv canvas.ms3-gl:active{cursor:grabbing}
+.ms3 .ms3-hud{position:absolute;left:16px;top:14px;z-index:2;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none}
+.ms3 .ms3-hud span{font:600 12.5px Geist,system-ui,sans-serif;color:#F4F0E8;background:rgba(22,26,24,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:6px 11px;border-radius:99px}
+.ms3 .ms3-hud span b{color:#E2A23B;font-weight:700}
+.ms3 .ms3-tip{position:absolute;right:14px;bottom:12px;z-index:2;font:500 11px 'Geist Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(31,36,33,.62);background:rgba(255,255,255,.55);padding:6px 10px;border-radius:99px;pointer-events:none;display:flex;gap:7px;align-items:center;transition:opacity .6s}
+.ms3 .ms3-tip svg{width:15px;height:15px}
+.ms3.ms3-moved .ms3-tip{opacity:0}
+.ms3 .ms3-load{position:absolute;inset:0;display:grid;place-items:center;z-index:1;font:500 12px 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:rgba(31,36,33,.6);transition:opacity .5s}
+.ms3 .ms3-load i{width:42px;height:42px;border-radius:50%;border:2px solid rgba(31,36,33,.15);border-top-color:#E2A23B;animation:ms3s 1s linear infinite;display:block;margin:0 auto 10px}
+@keyframes ms3s{to{transform:rotate(360deg)}}
+.ms3.ms3-on .ms3-load{opacity:0;pointer-events:none}
+.ms3 .dv-row button[hidden],.ms3 .dv-row[hidden]{display:none!important}
+.ms3 .ms3-play{font:600 13px Geist,sans-serif;color:#1F2421;background:#E2A23B;border:0;border-radius:99px;padding:9px 15px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.ms3 .ms3-play svg{width:12px;height:12px}
+@media (max-width:760px){.ms3 .ms3-cv{aspect-ratio:4/3.4}.ms3 .ms3-tip{display:none}}
+.ms3[data-rs] .ms3-cv{aspect-ratio:1120/770;background:#E9E4DA}
+.ms3 .rs-base{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ms3 .rs-stack,.ms3 .rs-slot{position:absolute;inset:0}
+.ms3 .rs-l{position:absolute;opacity:0;transition:opacity .55s cubic-bezier(.4,0,.2,1);max-width:none;pointer-events:none}
+.ms3 .rs-l.in{opacity:1}
+.ms3[data-rs] .ms3-cv{cursor:default}
+@media (prefers-reduced-motion:reduce){.ms3 .rs-l{transition:none}}
+/* ---- MELSON studio-bediening: tabbladen per onderdeel + materiaalstalen (anders dan chips) ---- */
+.ms3.ms-tabbed .ms3-ui,.ms3.ms-one .ms3-ui,.ms3.ms-phase .ms3-ui{background:#1F2421;border-radius:0 0 20px 20px;padding:0 0 16px}
+.ms3.ms-tabbed .dv-row[data-hud]{display:none!important}
+.ms3.ms-tabbed .dv-row[data-hud].ms-act,.ms3.ms-one .dv-row[data-hud]{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px;padding:16px 16px 4px;border:0!important;background:none!important}
+.ms3.ms-tabbed .dv-row[data-hud]>span,.ms3.ms-one .dv-row[data-hud]>span{display:none!important}
+.ms3.ms-tabbed .dv-row button,.ms3.ms-one .dv-row button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:stretch;gap:7px;font:600 12.5px/1.25 Geist,system-ui,sans-serif;color:rgba(243,239,230,.72);text-align:left;transition:color .2s}
+.ms3.ms-tabbed .dv-row button i,.ms3.ms-one .dv-row button i{display:block!important;width:100%!important;height:auto!important;aspect-ratio:1.35;border-radius:10px!important;margin:0!important;background:linear-gradient(135deg,rgba(255,255,255,.22),transparent 45%,rgba(0,0,0,.18)),var(--c)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 1px 0 rgba(0,0,0,.4);transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .25s}
+.ms3.ms-tabbed .dv-row button:not([style]),.ms3.ms-one .dv-row button:not([style]){border:1px solid rgba(243,239,230,.14);border-radius:10px;padding:12px 10px;min-height:52px;justify-content:center}
+.ms3.ms-tabbed .dv-row button:hover i{transform:translateY(-2px)}
+.ms3.ms-tabbed .dv-row button.on,.ms3.ms-one .dv-row button.on{color:#F3EFE6}
+.ms3.ms-tabbed .dv-row button.on i,.ms3.ms-one .dv-row button.on i{box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),0 0 0 2px #1F2421,0 0 0 4px #E2A23B}
+.ms3.ms-tabbed .dv-row button.on:not([style]),.ms3.ms-one .dv-row button.on:not([style]){border-color:#E2A23B;background:rgba(226,162,59,.1)}
+.ms3.ms-tabbed .dv-row button:focus-visible,.ms3.ms-one .dv-row button:focus-visible{outline:2px solid #E2A23B;outline-offset:3px;border-radius:10px}
+/* fases als bouwtijdlijn */
+.ms3.ms-phase .dv-row[data-hud]{display:flex!important;gap:0;padding:22px 18px 8px;border:0!important;background:none!important;position:relative;counter-reset:fs}
+.ms3.ms-phase .dv-row[data-hud]>span{display:none!important}
+.ms3.ms-phase .dv-row[data-hud]::before{content:"";position:absolute;left:30px;right:30px;top:31px;height:2px;background:rgba(243,239,230,.14)}
+.ms3.ms-phase .dv-row[data-hud] button{all:unset;cursor:pointer;flex:1;display:flex;flex-direction:column;align-items:center;gap:10px;font:600 12px/1.25 Geist,system-ui,sans-serif;color:rgba(243,239,230,.6);text-align:center;position:relative;counter-increment:fs;padding:0 4px}
+.ms3.ms-phase .dv-row[data-hud] button::before{content:counter(fs);width:20px;height:20px;border-radius:50%;background:#1F2421;border:2px solid rgba(243,239,230,.3);display:grid;place-items:center;font:600 10px/1 'Geist Mono',monospace;color:rgba(243,239,230,.6);position:relative;z-index:1;transition:all .3s}
+.ms3.ms-phase .dv-row[data-hud] button.on{color:#F3EFE6}
+.ms3.ms-phase .dv-row[data-hud] button.on::before{background:#E2A23B;border-color:#E2A23B;color:#1F2421;box-shadow:0 0 0 5px rgba(226,162,59,.18)}
+.ms3.ms-phase .ms3-playrow{display:flex!important;justify-content:center;padding:8px 0 0;border:0!important;background:none!important}
+.ms3.ms-tabbed .dv-go,.ms3.ms-one .dv-go,.ms3.ms-phase .dv-go{padding:10px 16px 0;margin:0;border-top:1px solid rgba(243,239,230,.08)}
+@media (max-width:760px){.ms3.ms-tabbed .dv-row[data-hud].ms-act{grid-template-columns:repeat(3,1fr)}.ms3.ms-phase .dv-row[data-hud] button{font-size:10.5px}}
+.ms3.ms-tabbed .ms3-hud{display:none}
+
+.ms3.ms-phase .ms3-play{background:transparent;border:1px solid #E2A23B;color:#E2A23B}.ms3.ms-phase .ms3-play.on{background:#E2A23B;color:#1F2421}
+
+/* ---- keuzebalk v2: leesbare onderdeel-tabs + stapnavigatie ---- */
+.ms3 .ms-tb{display:flex;flex-wrap:wrap;gap:8px;padding:16px 16px 0;margin:0}
+.ms3 .ms-tb button{all:unset;box-sizing:border-box;cursor:pointer;flex:1 1 150px;max-width:260px;min-width:0;display:flex;flex-direction:column;gap:6px;padding:12px 14px 13px;border-radius:14px;background:rgba(243,239,230,.05);border:1px solid rgba(243,239,230,.1);color:#F3EFE6;position:relative;transition:background .25s,border-color .25s,color .25s,transform .25s cubic-bezier(.22,1,.36,1)}
+.ms3 .ms-tb button:hover{background:rgba(243,239,230,.09);border-color:rgba(243,239,230,.2)}
+.ms3 .ms-tb .ms-tl{font:600 15px/1.15 Geist,system-ui,sans-serif;letter-spacing:-.005em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ms3 .ms-tb .ms-tc{display:flex;align-items:center;gap:7px;min-width:0;font:500 12.5px/1.2 Geist,system-ui,sans-serif;color:rgba(243,239,230,.56)}
+.ms3 .ms-tb .ms-tc i{flex:none;width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+.ms3 .ms-tb .ms-tc i[hidden]{display:none}
+.ms3 .ms-tb .ms-tc b{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ms3 .ms-tb button::before{content:"";position:absolute;left:14px;top:-1px;width:24px;height:3px;border-radius:0 0 3px 3px;background:#E2A23B;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.ms3 .ms-tb button.on{background:#F3EFE6;border-color:#F3EFE6;color:#1F2421}
+.ms3 .ms-tb button.on::before{transform:none}
+.ms3 .ms-tb button.on .ms-tc{color:rgba(31,36,33,.66)}
+.ms3 .ms-tb button.on .ms-tc i{box-shadow:inset 0 0 0 1px rgba(31,36,33,.25)}
+.ms3 .ms-tb button:focus-visible{outline:2px solid #E2A23B;outline-offset:2px}
+.ms3 .ms-sh{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:16px 16px 0;padding-top:16px;border-top:1px solid rgba(243,239,230,.09)}
+.ms3 .ms-st{min-width:0}
+.ms3 .ms-st small{display:block;font:500 10.5px/1 'Geist Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#E2A23B;margin-bottom:6px}
+.ms3 .ms-st b{display:block;font:800 22px/1.05 Archivo,system-ui,sans-serif;color:#F3EFE6;letter-spacing:-.01em}
+.ms3 .ms-nv{display:flex;gap:8px;flex:none}
+.ms3 .ms-nv button{all:unset;box-sizing:border-box;cursor:pointer;height:42px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:99px;font:600 13.5px/1 Geist,system-ui,sans-serif;transition:background .25s,color .25s,opacity .25s,transform .25s}
+.ms3 .ms-nv .ms-pv{width:42px;border:1px solid rgba(243,239,230,.22);color:#F3EFE6}
+.ms3 .ms-nv .ms-pv svg{transform:rotate(180deg)}
+.ms3 .ms-nv .ms-pv:hover{border-color:#F3EFE6}
+.ms3 .ms-nv .ms-pv:disabled{opacity:.28;cursor:default}
+.ms3 .ms-nv .ms-nx{padding:0 18px;background:#E2A23B;color:#1F2421;max-width:320px}
+.ms3 .ms-nv .ms-nx span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ms3 .ms-nv .ms-nx svg{flex:none;transition:transform .25s}
+.ms3 .ms-nv .ms-nx:hover svg{transform:translateX(3px)}
+.ms3 .ms-nv .ms-nx.ms-done{background:#F3EFE6}
+.ms3 .ms-nv button:focus-visible{outline:2px solid #F3EFE6;outline-offset:2px}
+.ms3.ms-tabbed .dv-row[data-hud].ms-act{padding-top:16px!important}
+.ms3.ms-tabbed .dv-row button{font-size:13px!important}
+.ms3 .dv-row.ms-in>button{animation:msUp .5s cubic-bezier(.22,1,.36,1) both}
+.ms3 .dv-row.ms-in>button:nth-of-type(2){animation-delay:.04s}.ms3 .dv-row.ms-in>button:nth-of-type(3){animation-delay:.08s}.ms3 .dv-row.ms-in>button:nth-of-type(4){animation-delay:.12s}.ms3 .dv-row.ms-in>button:nth-of-type(5){animation-delay:.16s}.ms3 .dv-row.ms-in>button:nth-of-type(n+6){animation-delay:.2s}
+@keyframes msUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (max-width:760px){
+.ms3 .ms-tb{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:14px 14px 2px;-webkit-mask:linear-gradient(90deg,#000 85%,transparent);mask:linear-gradient(90deg,#000 85%,transparent)}
+.ms3 .ms-tb::-webkit-scrollbar{display:none}
+.ms3 .ms-tb button{flex:0 0 auto;min-width:138px;max-width:180px;scroll-snap-align:start}
+.ms3 .ms-sh{margin:12px 14px 0;padding-top:14px}
+.ms3 .ms-st b{font-size:18px}
+.ms3 .ms-nv .ms-nx{padding:0 14px;max-width:200px}
+}
+@media (prefers-reduced-motion:reduce){.ms3 .dv-row.ms-in>button{animation:none}}
+.ms3 .ms-tb .ms-th{display:flex;align-items:center;gap:9px;min-width:0}
+.ms3 .ms-tb .ms-th svg{flex:none;color:#E2A23B;transition:color .25s,transform .35s cubic-bezier(.22,1,.36,1)}
+.ms3 .ms-tb button:hover .ms-th svg{transform:translateY(-1px) scale(1.06)}
+.ms3 .ms-tb button.on .ms-th svg{color:#A85A34}
+.ms3 .ms-tb .ms-tc{padding-left:27px}
+.ms3 .ms-st{display:flex;align-items:center;gap:14px}
+.ms3 .ms-si{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(226,162,59,.12);color:#E2A23B;box-shadow:inset 0 0 0 1px rgba(226,162,59,.3)}
+@media (max-width:760px){.ms3 .ms-si{width:40px;height:40px;border-radius:12px}.ms3 .ms-si svg{width:22px;height:22px}}
+@media (max-width:760px){.ms3 .ms-sh{flex-wrap:wrap;gap:12px}.ms3 .ms-st small{white-space:nowrap}.ms3 .ms-nv{width:100%}.ms3 .ms-nv .ms-nx{flex:1;max-width:none;justify-content:space-between}}
+
+/* keuzetegels met echte render-uitsnede + kleurstip */
+.ms3 .dv-row button.ms-th{all:unset;cursor:pointer;display:flex!important;flex-direction:column;gap:7px;font:600 12.5px/1.25 Geist,system-ui,sans-serif;color:rgba(243,239,230,.72);border:0!important;padding:0!important;min-height:0!important;background:none!important;position:relative}
+.ms3 .dv-row button.ms-th i{display:block!important;width:100%!important;aspect-ratio:1.35;border-radius:12px!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),0 6px 14px -8px rgba(0,0,0,.7)!important;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .25s!important;position:relative}
+.ms3 .dv-row button.ms-th[style] i::after{content:"";position:absolute;right:7px;bottom:7px;width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px rgba(20,24,22,.85)}
+.ms3 .dv-row button.ms-th:hover i{transform:translateY(-3px) scale(1.03)}
+.ms3 .dv-row button.ms-th.on{color:#F3EFE6}
+.ms3 .dv-row button.ms-th.on i{box-shadow:0 0 0 2px #1F2421,0 0 0 4px #E2A23B,0 10px 20px -10px rgba(0,0,0,.8)!important}
+.ms3 .dv-row button.ms-th.on::after{content:"✓";position:absolute;left:7px;top:7px;width:20px;height:20px;border-radius:50%;background:#E2A23B;color:#1F2421;font:800 11px/20px Geist,system-ui,sans-serif;text-align:center}
+.ms3.ms-tabbed .dv-row[data-hud].ms-act{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:14px 12px}

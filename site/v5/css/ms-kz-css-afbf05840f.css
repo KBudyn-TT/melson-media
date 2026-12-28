@@ -1,0 +1,22 @@
+
+#kd-root .ms-kz .kz-g,#kd-root .ms-kz .kz-tip{text-align:left}
+#kd-root .ms-kz .kz-g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+#kd-root .ms-kz .kz-c{background:#fff;border:1px solid rgba(31,36,33,.08);border-radius:22px;padding:24px 24px 22px;position:relative}
+#kd-root .ms-kz .kz-c:first-child{background:#1F2421;color:#F3EFE6;border-color:#1F2421}
+#kd-root .ms-kz .kz-h{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+#kd-root .ms-kz .kz-h i{flex:0 0 38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#F6F3EC;color:#A85A34}
+#kd-root .ms-kz .kz-c:first-child .kz-h i{background:rgba(226,162,59,.16);color:#E2A23B}
+#kd-root .ms-kz .kz-h svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#kd-root .ms-kz .kz-h b{font:750 18px/1.2 Archivo,Geist,system-ui,sans-serif}
+#kd-root .ms-kz ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+#kd-root .ms-kz li{display:flex;gap:10px;font:400 15px/1.45 Geist,system-ui,sans-serif;color:#3D3A35}
+#kd-root .ms-kz .kz-c:first-child li{color:rgba(243,239,230,.88)}
+#kd-root .ms-kz li::before{content:"";flex:0 0 7px;height:7px;margin-top:8px;border-radius:50%;background:#E2A23B}
+#kd-root .ms-kz .kz-c:nth-child(2) li::before{border-radius:2px;background:#A85A34}
+#kd-root .ms-kz .kz-c:nth-child(3) li::before{background:none;box-shadow:inset 0 0 0 2px #4F6B57}
+#kd-root .ms-kz .kz-tip{margin-top:14px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px 20px;background:#EBDDB5;border-radius:22px;padding:18px 22px}
+#kd-root .ms-kz .kz-tip span{font:600 10.5px/1 'Geist Mono',ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#1F2421;background:rgba(255,255,255,.55);padding:8px 10px;border-radius:99px;white-space:nowrap}
+#kd-root .ms-kz .kz-tip p{margin:0;font:500 15px/1.5 Geist,system-ui,sans-serif;color:#1F2421}
+#kd-root .ms-kz .kz-tip a{display:inline-flex;align-items:center;gap:8px;background:#1F2421;color:#F3EFE6!important;text-decoration:none;border-radius:99px;padding:11px 16px;font:650 14px/1 Geist,system-ui,sans-serif;white-space:nowrap;transition:transform .2s}
+#kd-root .ms-kz .kz-tip a:hover{transform:translateY(-2px)}
+@media(max-width:900px){#kd-root .ms-kz .kz-g{grid-template-columns:1fr}#kd-root .ms-kz .kz-tip{grid-template-columns:1fr}#kd-root .ms-kz .kz-tip span{justify-self:start}}

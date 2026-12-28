@@ -1,0 +1,37 @@
+
+.nf404{width:min(980px,100%);margin:0 auto 10px;display:block;overflow:hidden;border-radius:28px;box-shadow:0 30px 60px -40px rgba(31,36,33,.45)}
+.nf404 .b{opacity:0;transform-box:fill-box;transform-origin:50% 0;animation:nfB .9s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(var(--d) + .4s)}
+@keyframes nfB{0%{opacity:0;transform:translateY(-70px) rotate(-8deg)}55%{opacity:1;transform:translateY(3px) rotate(0)}75%{transform:translateY(-1.5px)}100%{opacity:1;transform:none}}
+.nf404 .hook{animation:nfHook 4.6s ease-in-out infinite;transform-origin:742px 64px}
+@keyframes nfHook{0%,100%{transform:rotate(-2.4deg)}50%{transform:rotate(2.4deg)}}
+.nf404 .lift{animation:nfLift 4.6s ease-in-out infinite}
+@keyframes nfLift{0%,100%{transform:translateY(0)}50%{transform:translateY(12px)}}
+.nf404 .arm{transform-box:fill-box;transform-origin:0 0;animation:nfArm 1.1s ease-in-out infinite}
+@keyframes nfArm{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(22deg)}}
+.nf404 .walk{animation:nfWalk 9s linear infinite}
+@keyframes nfWalk{0%{transform:translateX(0)}48%{transform:translateX(290px)}50%{transform:translateX(290px)}98%{transform:translateX(0)}100%{transform:translateX(0)}}
+.nf404 .turn{animation:nfTurn 9s steps(1) infinite}
+@keyframes nfTurn{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}100%{transform:scaleX(1)}}
+.nf404 .bob{animation:nfBob .45s ease-in-out infinite}
+@keyframes nfBob{50%{transform:translateY(-2px)}}
+.nf404 .wheel{transform-box:fill-box;transform-origin:50% 50%;animation:nfWh .6s linear infinite}
+@keyframes nfWh{to{transform:rotate(360deg)}}
+.nf404 .dust circle{opacity:0;animation:nfDust 2.2s ease-out infinite}
+@keyframes nfDust{0%{opacity:.0;transform:translate(0,0)}15%{opacity:.6}100%{opacity:0;transform:translate(-26px,-30px)}}
+.nf404 .tape{opacity:0;transform-box:fill-box;transform-origin:50% 50%;animation:nfTape .7s cubic-bezier(.2,.9,.3,1.3) forwards;animation-delay:3.6s}
+@keyframes nfTape{0%{opacity:0;transform:scale(.6) rotate(-10deg)}100%{opacity:1;transform:rotate(-4deg)}}
+.nf404 .bubble{opacity:0;animation:nfBub 6s ease-in-out infinite;animation-delay:4.2s}
+@keyframes nfBub{0%,100%{opacity:0;transform:translateY(6px)}8%,70%{opacity:1;transform:none}80%{opacity:0}}
+.nf404 [data-ln]{display:none}html[lang^="nl"] .nf404 [data-ln="nl"],html[lang^="fr"] .nf404 [data-ln="fr"],html[lang^="en"] .nf404 [data-ln="en"],html:not([lang]) .nf404 [data-ln="nl"]{display:inline}
+.nf404 .cloud{animation:nfCl 38s linear infinite}.nf404 .cloud.c2{animation-duration:52s;animation-delay:-20s}
+@keyframes nfCl{from{transform:translateX(-260px)}to{transform:translateX(1100px)}}
+.nf404 .sky1{animation:nfPar 60s ease-in-out infinite alternate}.nf404 .sky2{animation:nfPar 40s ease-in-out infinite alternate-reverse}
+@keyframes nfPar{to{transform:translateX(-30px)}}
+.nf404 .sun{animation:nfSun 8s ease-in-out infinite}@keyframes nfSun{50%{transform:scale(1.04)}}
+.nf404 .shine{animation:nfShine 5.5s ease-in-out infinite;animation-delay:4.5s;opacity:0}
+@keyframes nfShine{0%{opacity:0;transform:translateX(-200px)}10%{opacity:.9}40%{opacity:.9;transform:translateX(820px)}41%,100%{opacity:0;transform:translateX(820px)}}
+.nf404 .shadow{opacity:0;animation:nfSh 1.2s ease forwards;animation-delay:2.6s}@keyframes nfSh{to{opacity:1}}
+.nf404 .bird{animation:nfBird 14s linear infinite}@keyframes nfBird{from{transform:translate(-80px,0)}to{transform:translate(1100px,-40px)}}
+.nf404 .wing{transform-box:fill-box;transform-origin:50% 100%;animation:nfWing .35s ease-in-out infinite alternate}@keyframes nfWing{to{transform:scaleY(-.6)}}
+.nf404 .spark{opacity:0;animation:nfSp 2.4s ease-out infinite}@keyframes nfSp{0%,60%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.3) rotate(45deg)}}
+@media (prefers-reduced-motion:reduce){.nf404 *{animation:none!important}.nf404 .b,.nf404 .tape,.nf404 .bubble{opacity:1}}

@@ -1,0 +1,17 @@
+
+html body #studio .sx-v{position:relative;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+html body #studio .ms-sxo{position:absolute;left:16px;top:52px;display:flex;flex-direction:column;gap:8px;z-index:3;pointer-events:none}
+html body #studio .ms-sxs{display:flex;gap:6px;background:rgba(31,36,33,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:8px 10px;border-radius:99px;box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
+html body #studio .ms-sxs i{width:20px;height:20px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);animation:msSw 9s infinite}
+html body #studio .ms-sxs i:nth-child(2){animation-delay:0s}html body #studio .ms-sxs i:nth-child(3){animation-delay:3s}html body #studio .ms-sxs i:nth-child(4){animation-delay:6s}
+html body #studio .ms-sxs i:nth-child(1),html body #studio .ms-sxs i:nth-child(5){animation:none}
+html body #studio .ms-sxs i.own{background:conic-gradient(#E2A23B,#B85A3A,#4F6B57,#3E4A5C,#E2A23B);animation:none}
+@keyframes msSw{0%,30%{transform:scale(1.25);box-shadow:0 0 0 2px #E2A23B}34%,100%{transform:scale(1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}}
+html body #studio .ms-sxt{position:relative;display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:#F3EFE6;color:#1F2421;border-radius:99px;padding:7px 12px;font:600 12.5px/1 Geist,system-ui,sans-serif;box-shadow:0 10px 30px -12px rgba(0,0,0,.5);min-width:150px}
+html body #studio .ms-sxt em{font:600 10px/1 'Geist Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#8A918C;font-style:normal}
+html body #studio .ms-sxt b{position:absolute;left:62px;opacity:0;animation:msTx 9s infinite}
+html body #studio .ms-sxt.f b{left:60px}
+html body #studio .ms-sxt b.b{animation-delay:3s}html body #studio .ms-sxt b.c{animation-delay:6s}
+@keyframes msTx{0%{opacity:0;transform:translateY(6px)}4%,30%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){html body #studio .ms-sxs i,html body #studio .ms-sxt b{animation:none}html body #studio .ms-sxt b.a{opacity:1}}
+@media(max-width:600px){html body #studio .ms-sxo{top:44px;left:10px;transform:scale(.85);transform-origin:top left}}

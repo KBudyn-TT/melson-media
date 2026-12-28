@@ -1,0 +1,14 @@
+
+html body #kd-root section.ms-mini{display:grid!important;grid-template-columns:1fr auto;grid-template-areas:"k a" "o o";align-items:center;gap:22px 24px!important;background:#fff;border:1px solid rgba(31,36,33,.08);border-radius:28px;padding:clamp(22px,3vw,34px) clamp(22px,3.4vw,40px)!important;box-shadow:0 30px 60px -45px rgba(0,0,0,.35);margin-bottom:clamp(48px,7vw,96px)!important}
+html body #kd-root .ms-mini .sv-kick{grid-area:k;white-space:nowrap}
+html body #kd-root .ms-mini-a{grid-area:a;display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:99px;background:#F6F3EC;box-shadow:inset 0 0 0 1px rgba(31,36,33,.1);transition:background .2s}
+html body #kd-root .ms-mini-a:hover{background:#EBDDB5}
+html body #kd-root .ms-mini ol{grid-area:o;display:grid!important;grid-template-columns:repeat(5,1fr);gap:0!important;position:relative;counter-reset:none}
+html body #kd-root .ms-mini ol::before{content:"";position:absolute;left:10%;right:10%;top:23px;height:2px;background:repeating-linear-gradient(90deg,#E2A23B 0 6px,transparent 6px 11px);opacity:.8}
+html body #kd-root .ms-mini li{position:relative;display:flex!important;flex-direction:column;align-items:center;gap:12px;padding:0 6px!important;background:none!important;border:0!important;border-radius:0!important;white-space:normal!important;text-align:center}
+html body #kd-root .ms-mini li::after{display:none!important}
+html body #kd-root .ms-mini li span{width:48px!important;height:48px!important;border-radius:50%;background:#fff!important;color:#1F2421!important;box-shadow:inset 0 0 0 2px #E2A23B,0 0 0 8px #fff;font:600 15px 'Geist Mono',ui-monospace,monospace!important;position:relative;z-index:1;transition:background .3s,color .3s}
+html body #kd-root .ms-mini li:last-child span{background:#E2A23B!important}
+html body #kd-root .ms-mini li:hover span{background:#1F2421!important;color:#E2A23B!important}
+html body #kd-root .ms-mini li b{font:650 15px/1.25 Geist,system-ui,sans-serif!important;color:#1F2421}
+@media(max-width:760px){html body #kd-root section.ms-mini{grid-template-columns:1fr;grid-template-areas:"k" "o" "a"}html body #kd-root .ms-mini ol{grid-template-columns:1fr;gap:14px!important}html body #kd-root .ms-mini ol::before{left:23px;right:auto;top:10px;bottom:10px;width:2px;height:auto;background:repeating-linear-gradient(180deg,#E2A23B 0 6px,transparent 6px 11px)}html body #kd-root .ms-mini li{flex-direction:row;text-align:left;gap:16px}html body #kd-root .ms-mini li span{box-shadow:inset 0 0 0 2px #E2A23B,0 0 0 5px #fff}html body #kd-root .ms-mini-a{justify-self:start}}

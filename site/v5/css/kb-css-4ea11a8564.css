@@ -1,0 +1,40 @@
+
+#kd-root .dv-cards .sw.kb{position:relative;overflow:hidden;background:none!important;height:150px}
+.kb-a{position:absolute;inset:0;width:100%;height:100%;display:block}
+.kb-coin{animation:kb-coin 4s cubic-bezier(.3,1.5,.5,1) infinite;animation-delay:var(--d)}@keyframes kb-coin{0%,10%{transform:translateY(-120px);opacity:0}25%,85%{transform:none;opacity:1}100%{opacity:0}}
+.kb-fl{animation:kb-fl 5s ease-in-out infinite}@keyframes kb-fl{50%{transform:translateY(-4px)}}
+.kb-sw{animation:kb-sw 3s ease-in-out infinite}@keyframes kb-sw{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.kb-ptr{animation:kb-ptr 5s cubic-bezier(.5,0,.2,1) infinite}@keyframes kb-ptr{0%,15%{transform:translate(0,155px)}55%,85%{transform:translate(0,55px)}100%{transform:translate(0,155px)}}
+.kb-step circle,.kb-step text{transition:none}.kb-step{animation:kb-st 4s infinite;animation-delay:var(--d)}@keyframes kb-st{0%{opacity:.35}10%,80%{opacity:1}100%{opacity:.35}}
+.kb-stamp{transform-box:fill-box;transform-origin:center;animation:kb-stp 4s infinite}@keyframes kb-stp{0%,30%{opacity:0;transform:scale(1.8)}38%{opacity:1;transform:scale(.92)}42%,90%{opacity:1;transform:none}100%{opacity:0}}
+.kb-tg{animation:kb-tg 3s infinite;animation-delay:var(--d)}@keyframes kb-tg{0%,20%{transform:translateY(16px)}30%,100%{transform:none}}
+.kb-ok{transform-box:fill-box;transform-origin:center;animation:kb-okk 3s infinite}@keyframes kb-okk{0%,60%{transform:scale(0)}70%,95%{transform:none}}
+.kb-lay{animation:kb-lay 4s cubic-bezier(.3,1.4,.5,1) infinite;animation-delay:var(--d)}@keyframes kb-lay{0%,5%{opacity:0;transform:translateY(-30px)}20%,85%{opacity:1;transform:none}100%{opacity:0}}
+.kb-ins{stroke-dasharray:600;stroke-dashoffset:600;animation:kb-dash 4s infinite}@keyframes kb-dash{0%{stroke-dashoffset:600}50%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.kb-heat{animation:kb-heat 2s ease-in-out infinite;animation-delay:var(--d)}@keyframes kb-heat{0%{opacity:0;transform:translateY(20px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-14px)}}
+.kb-bead{stroke-dasharray:270;stroke-dashoffset:270;animation:kb-bead 4s infinite}@keyframes kb-bead{0%,10%{stroke-dashoffset:270}70%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.kb-gun{animation:kb-gun 4s infinite}@keyframes kb-gun{0%,10%{transform:translate(-40px,152px)}70%,90%{transform:translate(236px,152px)}100%{transform:translate(236px,152px);opacity:0}}
+.kb-drop{animation:kb-drop 2.2s ease-in infinite;animation-delay:var(--d)}@keyframes kb-drop{0%{transform:translateY(-10px);opacity:0}20%{opacity:1}70%{transform:translateY(40px);opacity:1}100%{transform:translateY(46px);opacity:0}}
+.kb-strip{transform-box:view-box;transform-origin:150px 0;animation:kb-strip 4s infinite}@keyframes kb-strip{0%,10%{transform:scaleX(0)}60%,90%{transform:none}100%{transform:none;opacity:0}}
+.kb-rl{animation:kb-rl 4s infinite}@keyframes kb-rl{0%,10%{transform:translateX(-90px)}60%,90%{transform:none}100%{opacity:0}}
+.kb-shine{animation:kb-shine 3s ease-in-out infinite}@keyframes kb-shine{0%{transform:skewX(-14deg) translateX(-60px);opacity:0}30%{opacity:.6}70%{transform:skewX(-14deg) translateX(180px);opacity:0}100%{opacity:0}}
+.kb-paint{transform-box:view-box;transform-origin:0 190px;animation:kb-pt 4s infinite}@keyframes kb-pt{0%,10%{transform:scaleY(0)}70%,90%{transform:scaleY(4)}100%{opacity:0;transform:scaleY(4)}}
+.kb-rol{animation:kb-rol 4s infinite}@keyframes kb-rol{0%,10%{transform:translateY(176px)}70%,90%{transform:translateY(24px)}100%{opacity:0}}
+.kb-gl{opacity:0;animation:kb-gl 3s ease-in-out infinite;animation-delay:var(--d)}@keyframes kb-gl{0%{opacity:0;transform:skewX(-12deg) translateX(-10px)}40%{opacity:var(--o)}80%{opacity:0;transform:skewX(-12deg) translateX(60px)}100%{opacity:0}}
+.kb-board{animation:kb-bd 4s infinite}.kb-board.b2{animation-delay:.6s}@keyframes kb-bd{0%,10%{opacity:0;transform:translateX(-30px)}25%,90%{opacity:1;transform:none}100%{opacity:0}}
+.kb-tape{stroke-dasharray:150;stroke-dashoffset:150;animation:kb-tp 4s infinite}@keyframes kb-tp{0%,45%{stroke-dashoffset:150}70%,92%{stroke-dashoffset:0}100%{opacity:0}}
+.kb-coat{transform-box:view-box;transform-origin:0 0;animation:kb-coat 4s infinite;animation-delay:var(--d)}@keyframes kb-coat{0%,5%{opacity:0;transform:translateX(20px)}20%,88%{opacity:1;transform:none}100%{opacity:0}}
+.kb-fan{animation:kb-fan 4s cubic-bezier(.4,0,.2,1) infinite}@keyframes kb-fan{0%,100%{transform:scaleX(.25)}40%,80%{transform:none}}
+.kb-pl{animation:kb-pl 4s cubic-bezier(.3,1.4,.5,1) infinite;animation-delay:var(--d)}@keyframes kb-pl{0%,5%{opacity:0;transform:translateY(-16px)}20%,88%{opacity:1;transform:none}100%{opacity:0}}
+.kb-lv{animation:kb-lv 3s ease-in-out infinite}@keyframes kb-lv{0%,100%{transform:translateX(-50px)}50%{transform:translateX(50px)}}
+.kb-crack{stroke-dasharray:200;stroke-dashoffset:200;animation:kb-cr 5s infinite}@keyframes kb-cr{0%{stroke-dashoffset:200}30%,100%{stroke-dashoffset:0}}
+.kb-fill{transform-box:view-box;transform-origin:0 0;transform:scaleY(0);animation:kb-fill 5s infinite}@keyframes kb-fill{0%,40%{transform:scaleY(0)}75%,92%{transform:none}100%{transform:none;opacity:0}}
+.kb-knife{animation:kb-kn 5s infinite}@keyframes kb-kn{0%,40%{transform:translate(110px,30px);opacity:0}45%{opacity:1}75%,90%{transform:translate(110px,184px);opacity:1}100%{opacity:0}}
+.kb-stk{animation:kb-stk 4s infinite;animation-delay:var(--d)}@keyframes kb-stk{0%,20%{opacity:1}60%,100%{opacity:0}}
+.kb-rlr{animation:kb-rlr 4s ease-in-out infinite}@keyframes kb-rlr{0%{transform:translate(70px,60px)}50%{transform:translate(330px,90px)}100%{transform:translate(70px,60px)}}
+.kb-tl{animation:kb-tl 4s cubic-bezier(.3,1.4,.5,1) infinite;animation-delay:var(--d)}@keyframes kb-tl{0%,5%{opacity:0;transform:scale(.6)}18%,88%{opacity:1;transform:none}100%{opacity:0}}
+.kb-tl{transform-box:fill-box;transform-origin:center}
+.kb-sign{animation:kb-sw 3s ease-in-out infinite}
+.kb-spk{transform-box:fill-box;transform-origin:center;animation:kb-spk 1.6s ease-in-out infinite;animation-delay:var(--d)}@keyframes kb-spk{0%,100%{transform:scale(0)}50%{transform:scale(1)}}
+.kb-rlr2{animation:kb-r2 2s ease-in-out infinite}@keyframes kb-r2{50%{transform:translateY(40px)}}
+@media(prefers-reduced-motion:reduce){.kb-a *{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}

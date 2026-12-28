@@ -1,0 +1,19 @@
+
+/* ===== MELSON v3 ===== */
+html,body{margin:0!important;padding:0!important;background:#F1EDE4}
+:is(#kk,#kd-root,.kk) .logo__s{transform:none!important}
+[class*="c-section"],[class*="c-row"],[class*="c-column"],[class*="c-custom-code"],[class*="c-wrapper"],.hl_page-preview--content,.fullSection,.inner{padding-top:0!important;margin-top:0!important}
+.ms-cine [data-ln]{display:none}html[lang^="nl"] .ms-cine [data-ln="nl"],html[lang^="fr"] .ms-cine [data-ln="fr"],html[lang^="en"] .ms-cine [data-ln="en"],html:not([lang]) .ms-cine [data-ln="nl"]{display:inline}
+.ms-cine.still1 .cf.on{animation-duration:12s}
+#kd-root .ms-scene-v .ms-cine,#kd-root .ms-st-v .ms-cine{margin:0;max-width:none;border-radius:20px;box-shadow:0 30px 60px -40px rgba(31,36,33,.7)}
+#kd-root .ms-scene-v:has(.ms-cine),#kd-root .ms-st-v:has(.ms-cine){padding:0!important;background:none!important;border:0!important}
+#kd-root .ms-scene-v:has(.ms-cine)::before,#kd-root .ms-st-v:has(.ms-cine)::before{display:none}
+#kk .ms-w3 .ms-cine{position:absolute;inset:0;margin:0;border-radius:inherit;box-shadow:none}
+#kk .ms-w3 .ms-cine .cv{height:100%;aspect-ratio:auto}#kk .ms-w3 .ms-cine .cc,#kk .ms-w3 .ms-cine .ct{display:none}
+#kk .ms-w3{padding:0!important}
+/* koppen: altijd 1 of 2 mooie lijnen */
+.ms-fit:not(.ms-nofit){white-space:nowrap!important;text-wrap:nowrap!important}
+#kd-root h1.ms-fit>mark,#kd-root h1.ms-fit>em,h1.ms-fit>mark,h1.ms-fit>em{display:block!important;width:max-content}
+h1.ms-fit{max-width:100%}*:has(>h1.ms-fit){min-width:0}h1.ms-fit.ms-nofit{white-space:normal!important}h1.ms-fit.ms-nofit>mark,h1.ms-fit.ms-nofit>em{display:inline!important;width:auto}
+h1.ms-fit.ms-fit-c>mark,h1.ms-fit.ms-fit-c>em{margin-left:auto!important;margin-right:auto!important}
+@media(min-width:1100px){#kd-root .dv-top.ms-h2{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)!important}}

@@ -1,0 +1,13 @@
+:is(#kk,body) footer.ft .nf-ph__btn{border:0;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}:is(#kk,body) footer.ft .nf-ph__btn:hover{background:#F0B653;transform:translateY(-1px)}
+:is(#kk,body) footer.ft .nf-ph__in{position:relative;overflow:hidden}
+:is(#kk,body) footer.ft .nf-fw{position:absolute;left:10px!important;right:10px!important;bottom:10px!important;z-index:5;padding:14px 12px 12px!important;border-radius:24px;background:rgba(20,23,21,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 -20px 40px -20px #000,inset 0 0 0 1px rgba(243,239,230,.12);transform:translateY(110%);opacity:0;transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .3s;pointer-events:none}
+:is(#kk,body) footer.ft .nf-fw.on{transform:none;opacity:1;pointer-events:auto}
+:is(#kk,body) footer.ft .nf-fw-h{display:flex;align-items:center;justify-content:space-between;margin:0 4px 10px!important;font:600 10.5px 'Geist Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:#E2A23B}
+:is(#kk,body) footer.ft .nf-fw-h button{all:unset;cursor:pointer;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(243,239,230,.1);color:#F3EFE6;font:600 14px/1 Geist,sans-serif}
+:is(#kk,body) footer.ft .nf-fw-g{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+:is(#kk,body) footer.ft .nf-fw-g a{display:flex;align-items:center;gap:8px;padding:8px!important;border-radius:14px;background:rgba(243,239,230,.05);color:#F3EFE6!important;text-decoration:none;font:600 12.5px Geist,system-ui,sans-serif;transition:background .2s,transform .2s;opacity:0;transform:translateY(8px)}
+:is(#kk,body) footer.ft .nf-fw.on .nf-fw-g a{opacity:1;transform:none;transition:opacity .35s calc(var(--i)*45ms + .12s),transform .45s cubic-bezier(.22,1,.36,1) calc(var(--i)*45ms + .12s),background .2s}
+:is(#kk,body) footer.ft .nf-fw-g a:hover{background:rgba(226,162,59,.18)}
+:is(#kk,body) footer.ft .nf-fw-g a:last-child:nth-child(odd){grid-column:1/-1;justify-content:center}
+:is(#kk,body) footer.ft .nf-fw-g .nf-fi{width:28px!important;height:28px!important;flex:none}
+@media(prefers-reduced-motion:reduce){.nf-fw,.nf-fw-g a{transition:none}}:is(#kk,body) footer.ft .nf-ph:has(.nf-fw.on) .nf-ph__st{opacity:0;transition:opacity .3s}

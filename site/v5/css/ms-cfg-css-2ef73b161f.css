@@ -1,0 +1,75 @@
+
+html body .ms-cfg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(340px,1fr);gap:clamp(14px,1.6vw,20px);width:min(1240px,calc(100% - 40px));margin:clamp(22px,3vw,36px) auto 0;text-align:left;align-items:stretch}
+html body .ms-cfg .cf-cv{position:relative;border-radius:24px;overflow:hidden;background:radial-gradient(90% 80% at 50% 18%,#FFFDF8,#EFE9DD 70%,#E7E0D2);box-shadow:inset 0 0 0 1px rgba(31,36,33,.07),0 50px 90px -50px rgba(0,0,0,.6);aspect-ratio:1/1;position:sticky;top:90px;align-self:start;transition:background .6s ease}
+html body .ms-cfg .cf-cv::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(31,36,33,.04) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(31,36,33,.04) 1px,transparent 1px) 0 0/32px 32px;-webkit-mask:radial-gradient(70% 70% at 50% 50%,#000,transparent);mask:radial-gradient(70% 70% at 50% 50%,#000,transparent)}
+html body .ms-cfg .cf-cv::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(45% 40% at 50% 58%,rgba(255,196,110,.28),transparent 70%);transition:opacity .6s ease;mix-blend-mode:screen}
+html body .ms-cfg .cf-cv svg{position:absolute;left:4%;top:11%;width:92%;height:85%;transition:filter .6s ease}
+html body .ms-cfg .cf-cv svg *{transition:fill .45s ease}
+html body .ms-cfg[data-mode="avond"] .cf-cv{background:radial-gradient(90% 80% at 50% 18%,#3A4250,#232A33 65%,#181D23)}
+html body .ms-cfg[data-mode="avond"] .cf-cv::after{opacity:1}
+html body .ms-cfg[data-mode="avond"] .cf-cv svg{filter:brightness(.72) saturate(.85) contrast(1.05)}
+html body .ms-cfg .cf-bar{position:absolute;left:16px;right:16px;top:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;z-index:2}
+html body .ms-cfg .cf-live{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.88);color:#1F2421;font:600 12px/1 Geist,system-ui,sans-serif;padding:8px 12px;border-radius:99px;box-shadow:0 6px 18px -10px rgba(0,0,0,.4)}
+html body .ms-cfg .cf-live i{width:7px;height:7px;border-radius:50%;background:#3FA36B;box-shadow:0 0 0 4px rgba(63,163,107,.2)}
+html body .ms-cfg .cf-modes{display:inline-flex;background:rgba(31,36,33,.86);border-radius:99px;padding:3px}
+html body .ms-cfg .cf-modes button{all:unset;cursor:pointer;font:600 12px/1 Geist,system-ui,sans-serif;color:rgba(243,239,230,.75);padding:7px 13px;border-radius:99px;transition:background .2s,color .2s}
+html body .ms-cfg .cf-modes button[aria-pressed="true"]{background:#E2A23B;color:#1F2421}
+html body .ms-cfg .cf-ui{background:#262B28;color:#F3EFE6;border-radius:24px;padding:clamp(18px,1.8vw,24px);display:flex;flex-direction:column;gap:14px;box-shadow:inset 0 0 0 1px rgba(243,239,230,.08);min-width:0}
+html body .ms-cfg .cf-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+html body .ms-cfg .cf-k{display:block;font:600 10.5px/1 'Geist Mono',ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#E2A23B;margin-bottom:8px}
+html body .ms-cfg .cf-head b{display:block;font:700 20px/1.2 Geist,system-ui,sans-serif}
+html body .ms-cfg .cf-intro{margin:0;font:400 13.5px/1.5 Geist,system-ui,sans-serif;color:rgba(243,239,230,.68);padding-bottom:14px;border-bottom:1px solid rgba(243,239,230,.1)}
+html body .ms-cfg .cf-reset{all:unset;cursor:pointer;font:600 12px/1 Geist,system-ui,sans-serif;color:rgba(243,239,230,.7);padding:8px 12px;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(243,239,230,.2);white-space:nowrap}
+html body .ms-cfg .cf-reset:hover{color:#F3EFE6;box-shadow:inset 0 0 0 1px #E2A23B}
+html body .ms-cfg .cf-rows{display:flex;flex-direction:column;gap:16px}
+html body .ms-cfg .cf-rh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:9px}
+html body .ms-cfg .cf-rh span{font:600 14px/1.2 Geist,system-ui,sans-serif;color:#F3EFE6;display:flex;align-items:center;gap:9px}html body .ms-cfg .cf-ic{width:26px;height:26px;padding:5px;box-sizing:border-box;border-radius:8px;background:rgba(226,162,59,.16);color:#E2A23B;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:0 0 26px}html body .ms-cfg .cf-rh{align-items:center!important}html body .ms-cfg .cf-cur{font:600 12px/1.2 Geist,system-ui,sans-serif;color:#E2A23B;background:rgba(226,162,59,.12);padding:4px 9px;border-radius:99px;white-space:nowrap}
+html body .ms-cfg .cf-rh em{font:600 10.5px/1 'Geist Mono',ui-monospace,monospace;font-style:normal;color:#E2A23B;letter-spacing:.1em}
+
+html body .ms-cfg .cf-sw{display:grid;grid-template-columns:repeat(var(--n,6),minmax(0,1fr));gap:6px}html body .ms-cfg .cf-sw>*{min-width:0}
+html body .ms-cfg .cf-sw button,html body .ms-cfg .cf-own{all:unset;position:relative;cursor:pointer;display:flex;flex-direction:column;gap:6px;padding:4px 4px 6px;border-radius:11px;background:rgba(243,239,230,.05);box-shadow:inset 0 0 0 1px rgba(243,239,230,.1);font:500 11px/1.2 Geist,system-ui,sans-serif!important;color:#F3EFE6!important;text-align:center;overflow-wrap:normal;word-break:normal;hyphens:manual;transition:background .2s,box-shadow .2s,transform .2s}
+html body .ms-cfg .cf-sw button i{display:block;height:28px;border-radius:8px;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.22)}
+html body .ms-cfg .cf-sw button i{position:relative;overflow:hidden;height:30px}
+html body .ms-cfg .cf-sw button i::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.22),transparent 45%,rgba(0,0,0,.12))}
+html body .ms-cfg [data-opt="eik"] i,html body .ms-cfg [data-opt="hout"] i{background:repeating-linear-gradient(90deg,var(--c) 0 13px,rgba(0,0,0,.18) 13px 14px),var(--c)!important;background-blend-mode:multiply}
+html body .ms-cfg [data-opt="visgraat"] i{background:repeating-linear-gradient(45deg,transparent 0 6px,rgba(0,0,0,.18) 6px 7px),repeating-linear-gradient(-45deg,transparent 0 6px,rgba(0,0,0,.12) 6px 7px),var(--c)!important}
+html body .ms-cfg [data-opt="tegel"] i{background:linear-gradient(rgba(0,0,0,.16) 1px,transparent 1px) 0 0/12px 12px,linear-gradient(90deg,rgba(0,0,0,.16) 1px,transparent 1px) 0 0/12px 12px,var(--c)!important}
+html body .ms-cfg [data-opt="beton"] i{background:radial-gradient(rgba(0,0,0,.12) 1px,transparent 1.5px) 0 0/7px 7px,radial-gradient(rgba(255,255,255,.25) 1px,transparent 1.5px) 3px 4px/9px 9px,var(--c)!important}
+html body .ms-cfg [data-opt="klinker"] i{background:linear-gradient(rgba(0,0,0,.2) 1px,transparent 1px) 0 0/100% 8px,repeating-linear-gradient(90deg,transparent 0 13px,rgba(0,0,0,.2) 13px 14px),var(--c)!important}
+html body .ms-cfg [data-opt="grind"] i{background:radial-gradient(circle,rgba(0,0,0,.18) 1.4px,transparent 2px) 0 0/6px 6px,radial-gradient(circle,rgba(255,255,255,.4) 1.2px,transparent 1.8px) 3px 2px/7px 7px,var(--c)!important}
+html body .ms-cfg [data-opt="glas"] i{background:linear-gradient(120deg,rgba(255,255,255,.7) 0 18%,transparent 19% 40%,rgba(255,255,255,.45) 41% 47%,transparent 48%),var(--c)!important}
+html body .ms-cfg [data-opt="poly"] i{background:repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 2px,transparent 2px 7px),var(--c)!important}
+html body .ms-cfg [data-opt="strepen"] i{background:repeating-linear-gradient(90deg,var(--c) 0 7px,#BFAE92 7px 10px)!important}
+html body .ms-cfg [data-opt="geometrisch"] i{background:linear-gradient(135deg,transparent 0 40%,rgba(226,162,59,.6) 40% 45%,transparent 45%) 0 0/12px 12px,linear-gradient(45deg,transparent 0 40%,rgba(226,162,59,.6) 40% 45%,transparent 45%) 0 0/12px 12px,var(--c)!important}
+html body .ms-cfg [data-opt="botanisch"] i{background:radial-gradient(ellipse 3px 6px at 30% 40%,#5E7A59 90%,transparent) 0 0/14px 14px,radial-gradient(ellipse 3px 6px at 70% 70%,#6F8A69 90%,transparent) 0 0/14px 14px,var(--c)!important}
+html body .ms-cfg [data-opt="pannen"] i{background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 7px),repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 6px,transparent 6px 12px),var(--c)!important}
+html body .ms-cfg [data-opt="leien"] i{background:linear-gradient(45deg,rgba(0,0,0,.22) 25%,transparent 25% 75%,rgba(0,0,0,.22) 75%) 0 0/10px 10px,var(--c)!important}
+html body .ms-cfg [data-opt="zink"] i{background:repeating-linear-gradient(90deg,rgba(255,255,255,.45) 0 1.5px,transparent 1.5px 9px),var(--c)!important}
+html body .ms-cfg [data-opt="douche"] i{background:linear-gradient(120deg,rgba(255,255,255,.7) 0 15%,transparent 16% 40%,rgba(255,255,255,.4) 41% 46%,transparent 47%),var(--c)!important}
+html body .ms-cfg [data-opt="bad"] i,html body .ms-cfg [data-opt="beide"] i{background:radial-gradient(ellipse 40% 30% at 50% 55%,#DCE6EA 60%,transparent 62%),var(--c)!important}
+html body .ms-cfg [data-opt="tafel"] i{background:repeating-linear-gradient(90deg,var(--c) 0 13px,rgba(0,0,0,.18) 13px 14px),var(--c)!important}
+html body .ms-cfg [data-opt="eiland"] i{background:linear-gradient(#E9E6DF 0 30%,var(--c) 30%)!important}
+html body .ms-cfg .cf-sw button:hover,html body .ms-cfg .cf-own:hover{background:rgba(243,239,230,.1);transform:translateY(-1px)}
+html body .ms-cfg .cf-sw button[aria-pressed="true"]{background:rgba(226,162,59,.14);box-shadow:inset 0 0 0 2px #E2A23B;color:#fff}
+html body .ms-cfg .cf-sw button[aria-pressed="true"]::after{content:"✓";position:absolute;top:7px;right:7px;width:14px;height:14px;border-radius:50%;background:#E2A23B;color:#1F2421;font:700 9px/14px Geist,system-ui,sans-serif;text-align:center}
+html body .ms-cfg .cf-sw button:focus-visible,html body .ms-cfg .cf-modes button:focus-visible,html body .ms-cfg .cf-reset:focus-visible,html body .ms-cfg .cf-cta:focus-visible,html body .ms-cfg .cf-own:focus-within{outline:2px solid #E2A23B;outline-offset:2px}
+html body .ms-cfg .cf-own input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+html body .ms-cfg .cf-own b{display:grid;place-items:center;height:28px;border-radius:8px;background:conic-gradient(#E2A23B,#B85A3A,#4F6B57,#3E4A5C,#E2A23B);color:#fff;font-size:15px}
+html body .ms-cfg .cf-own em{font-style:normal}
+html body .ms-cfg .cf-foot{margin-top:auto;display:flex;flex-direction:column;gap:10px;padding-top:14px;border-top:1px solid rgba(243,239,230,.1)}
+html body .ms-cfg .cf-sum{background:rgba(243,239,230,.06);border-radius:14px;padding:11px 13px}
+html body .ms-cfg .cf-sum span{display:block;font:600 10.5px/1 'Geist Mono',ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(243,239,230,.55);margin-bottom:6px}
+html body .ms-cfg .cf-sum p{margin:0;font:500 13px/1.5 Geist,system-ui,sans-serif;color:#F3EFE6}
+html body .ms-cfg .cf-sum p b{color:#E2A23B;font-weight:600}
+html body .ms-cfg .cf-cta{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#E2A23B;color:#1F2421!important;text-decoration:none;border-radius:14px;padding:14px 16px;font:700 14px/1.2 Geist,system-ui,sans-serif;transition:transform .2s,background .2s}
+html body .ms-cfg .cf-cta:hover{transform:translateY(-2px);background:#EDB34F}
+html body .ms-cfg .cf-cta i{font-style:normal}
+html body .ms-cfg .cf-note{margin:0;font:400 11.5px/1.5 Geist,system-ui,sans-serif;color:rgba(243,239,230,.5)}
+.ms-cfg[data-g-floor="eik"] [data-grp="floor"]:not([data-opt="eik"]),.ms-cfg[data-g-floor="visgraat"] [data-grp="floor"]:not([data-opt="visgraat"]),.ms-cfg[data-g-floor="tegel"] [data-grp="floor"]:not([data-opt="tegel"]),.ms-cfg[data-g-floor="beton"] [data-grp="floor"]:not([data-opt="beton"]){display:none}
+html body section.ms-studio .ms-sh{flex-direction:column!important;align-items:center!important;justify-content:center!important;text-align:center!important;gap:14px!important}
+html body section.ms-studio .ms-sh>div{flex:0 0 auto!important;display:flex;flex-direction:column;align-items:center}
+html body section.ms-studio .ms-sh p{max-width:620px!important;margin:0 auto!important}
+html body section.ms-studio .kd-h{text-wrap:balance}
+@media(max-width:980px){html body .ms-cfg{grid-template-columns:1fr;width:calc(100% - 28px)}html body .ms-cfg .cf-cv{position:relative;top:0;aspect-ratio:1/.95}}
+@media(max-width:560px){html body .ms-cfg .cf-sw{grid-template-columns:repeat(var(--m,4),minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){html body .ms-cfg *{transition:none!important}}

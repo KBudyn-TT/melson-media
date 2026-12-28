@@ -1,0 +1,23 @@
+
+#kd-root .pv-top,.pv-top{background:#1A1F1C!important;overflow:hidden;padding:clamp(120px,12vw,160px) 0 clamp(50px,6vw,80px)!important}
+.pv-top::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 70% at 85% 40%,rgba(226,162,59,.14),transparent 65%),linear-gradient(rgba(243,239,230,.04) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(243,239,230,.04) 1px,transparent 1px) 0 0/40px 40px;pointer-events:none}
+.pv-top .kd-drips{display:none!important}
+.pv-top .pv-g{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
+html body .pv-top h1.kd-h mark,html body .pv-top .kd-h mark{background:none!important;background-image:none!important;color:#E2A23B!important;box-shadow:none!important;padding:0!important}html body .pv-top .kd-h mark::before,html body .pv-top .kd-h mark::after{display:none!important}
+html body .pv-top .av-sum{grid-template-columns:1fr 1fr!important}
+.pv-art{display:block;width:100%;height:auto;filter:drop-shadow(0 30px 50px rgba(0,0,0,.4))}
+.pv-chip{opacity:0;animation:pv-in 10s infinite}.pv-chip.c2{animation-delay:.4s}.pv-chip.c3{animation-delay:.8s}.pv-chip.c4{animation-delay:1.2s}
+@keyframes pv-in{0%{opacity:0;transform:translateX(-20px)}6%,50%{opacity:1;transform:none}62%,100%{opacity:0;transform:translateX(60px)}}
+.pv-flow{animation:pv-flow 1.2s linear infinite}@keyframes pv-flow{to{stroke-dashoffset:-22}}
+.pv-dial{transform-box:fill-box;transform-origin:center;animation:pv-dial 10s cubic-bezier(.5,0,.2,1) infinite}@keyframes pv-dial{0%,40%{transform:rotate(0)}55%,100%{transform:rotate(270deg)}}
+.pv-shield{transform-box:fill-box;transform-origin:center;animation:pv-sh 10s infinite}@keyframes pv-sh{0%,55%{opacity:0;transform:scale(.4)}62%,92%{opacity:1;transform:none}100%{opacity:0}}
+.pv-ck{stroke-dasharray:1;stroke-dashoffset:1;animation:pv-ck 10s infinite}@keyframes pv-ck{0%,62%{stroke-dashoffset:1}70%,100%{stroke-dashoffset:0}}
+.av-doc{animation:av-fl 6s ease-in-out infinite}@keyframes av-fl{50%{translate:0 -6px}}
+.av-ck{stroke-dasharray:1;stroke-dashoffset:1;animation:av-ck 10s infinite}
+.av-row.r1 .av-ck{animation-delay:.6s}.av-row.r2 .av-ck{animation-delay:1.2s}.av-row.r3 .av-ck{animation-delay:1.8s}
+@keyframes av-ck{0%,8%{stroke-dashoffset:1}14%,88%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:1}}
+.av-sig{stroke-dasharray:1;stroke-dashoffset:1;animation:av-sig 10s infinite}@keyframes av-sig{0%,30%{stroke-dashoffset:1}50%,88%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:1}}
+.av-pen{animation:av-pen 10s infinite}@keyframes av-pen{0%,28%{opacity:0;transform:translate(-40px,0)}32%{opacity:1}50%{opacity:1;transform:translate(110px,-4px)}56%,100%{opacity:0;transform:translate(130px,-20px)}}
+.av-stamp{transform-box:fill-box;transform-origin:center;animation:av-st 10s infinite}@keyframes av-st{0%,56%{opacity:0;transform:scale(1.8)}60%{opacity:1;transform:scale(.94)}63%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@media(max-width:900px){.pv-top .pv-g{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.pv-art *{animation:none!important;opacity:1!important}.pv-ck,.av-ck,.av-sig{stroke-dashoffset:0}}

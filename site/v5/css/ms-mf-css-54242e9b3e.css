@@ -1,0 +1,20 @@
+
+html body .ms-mf{position:absolute;inset:0;background:radial-gradient(90% 80% at 50% 25%,#FFFDF8,#EFE9DD 70%,#E5DECF);overflow:hidden}
+html body .ms-mf svg{position:absolute;left:3%;top:3%;width:94%;height:84%}
+html body .ms-mf .mf-st{opacity:0;animation:mfFade 15s cubic-bezier(.45,0,.25,1) infinite;will-change:opacity,transform;transform-box:view-box;transform-origin:50% 60%}
+html body .ms-mf .s1,html body .ms-mf .mf-l span.s1{animation-delay:3s}html body .ms-mf .s2,html body .ms-mf .mf-l span.s2{animation-delay:6s}html body .ms-mf .s3,html body .ms-mf .mf-l span.s3{animation-delay:9s}html body .ms-mf .s4,html body .ms-mf .mf-l span.s4{animation-delay:12s}
+@keyframes mfFade{0%{opacity:0;transform:translateY(-6px) scale(1.012)}7%{opacity:1;transform:none}27%{opacity:1;transform:none}31%,100%{opacity:0;transform:none}}
+@keyframes mfLab{0%{opacity:0;transform:translateY(6px)}5%,19%{opacity:1;transform:none}22%,100%{opacity:0;transform:none}}
+html body .ms-mf::before{content:"";position:absolute;left:18%;right:18%;bottom:9%;height:14%;border-radius:50%;background:radial-gradient(closest-side,rgba(31,36,33,.16),transparent);filter:blur(4px);animation:mfSh 3s ease-in-out infinite}
+@keyframes mfSh{0%,100%{transform:scaleX(.96);opacity:.8}10%{transform:scaleX(1.04);opacity:1}}
+html body .ms-mf::after{content:"";position:absolute;inset:-20% -60%;background:linear-gradient(105deg,transparent 42%,rgba(255,250,236,.55) 50%,transparent 58%);transform:translateX(-60%);animation:mfSw 3s cubic-bezier(.4,0,.2,1) infinite;pointer-events:none;mix-blend-mode:soft-light}
+@keyframes mfSw{0%{transform:translateX(-60%)}22%,100%{transform:translateX(60%)}}
+html body .ms-mf .mf-l{position:absolute;left:22px;bottom:16px;height:30px;min-width:150px}
+html body .ms-mf .mf-l span{position:absolute;left:0;top:0;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;background:rgba(31,36,33,.9);color:#F3EFE6;border-radius:99px;padding:5px 14px 5px 5px;font:600 12.5px/1 Geist,system-ui,sans-serif;opacity:0;animation:mfLab 15s cubic-bezier(.3,.7,.2,1) infinite;box-shadow:0 10px 24px -12px rgba(0,0,0,.6)}
+html body .ms-mf .mf-l span i{font:600 10px/20px 'Geist Mono',ui-monospace,monospace;font-style:normal;width:20px;height:20px;border-radius:50%;background:#E2A23B;color:#1F2421;text-align:center}
+html body .ms-mf .mf-l em{font-style:normal}
+html body .ms-mf .mf-dots{position:absolute;right:16px;bottom:24px;display:flex;gap:5px}
+html body .ms-mf .mf-dots b{width:18px;height:3px;border-radius:2px;background:rgba(31,36,33,.16);overflow:hidden;position:relative}
+html body .ms-mf .mf-dots b::after{content:"";position:absolute;inset:0;background:#E2A23B;transform:scaleX(0);transform-origin:left;animation:mfBar 15s linear infinite;animation-delay:inherit}
+@keyframes mfBar{0%{transform:scaleX(0)}20%{transform:scaleX(1)}21%,100%{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){html body .ms-mf::after,html body .ms-mf::before{animation:none;display:none}html body .ms-mf .mf-st,html body .ms-mf .mf-l span{animation:none}html body .ms-mf .s4,html body .ms-mf .mf-l span.s4{opacity:1}}

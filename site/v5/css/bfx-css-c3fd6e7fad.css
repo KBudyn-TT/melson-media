@@ -1,0 +1,20 @@
+
+.bfx{position:relative!important;display:block;overflow:hidden}.ms-phf.bfx::after,:is(#kk,#kd-root) .ms-phf.bfx::after{display:none!important}
+.bfx img{display:block;width:100%;height:100%;object-fit:cover}
+.bfx .bf-a{position:relative}
+.bfx .bf-b{position:absolute;inset:0;clip-path:inset(0 0 0 100%);animation:bfW 8s cubic-bezier(.65,0,.25,1) infinite}
+.bfx .bf-b img{position:absolute;inset:0}
+.bfx .bf-l{position:absolute;top:0;bottom:0;left:100%;width:2px;margin-left:-1px;background:#E2A23B;box-shadow:0 0 16px 2px rgba(226,162,59,.6);animation:bfL 8s cubic-bezier(.65,0,.25,1) infinite;z-index:2}
+.bfx .bf-l b{position:absolute;top:50%;left:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:#E2A23B;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.bfx .bf-l b:before,.bfx .bf-l b:after{content:"";position:absolute;top:50%;width:0;height:0;margin-top:-5px;border:5px solid transparent}
+.bfx .bf-l b:before{left:3px;border-right-color:#1F2421}.bfx .bf-l b:after{right:3px;border-left-color:#1F2421}
+.bfx .bf-t{position:absolute;top:12px;z-index:3;display:inline-flex;align-items:center;gap:6px;padding:6px 11px 6px 9px;border-radius:999px;background:rgba(31,36,33,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#F3EFE6;font:600 10.5px/1 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 8px 18px -10px rgba(0,0,0,.6);transition:opacity .4s}
+.bfx .bf-t i{width:6px;height:6px;border-radius:50%;background:#C9C2B5}
+.bfx .bf-t2 i{background:#E2A23B}
+.bfx .bf-t1{left:12px;animation:bfT1 8s infinite}.bfx .bf-t2{right:12px;animation:bfT2 8s infinite}
+.bfx [data-ln]{display:none}html[lang^="fr"] .bfx [data-ln="fr"],html[lang^="en"] .bfx [data-ln="en"],html:not([lang^="fr"]):not([lang^="en"]) .bfx [data-ln="nl"]{display:inline}
+@keyframes bfW{0%,10%{clip-path:inset(0 0 0 100%)}42%,74%{clip-path:inset(0 0 0 0)}96%,100%{clip-path:inset(0 0 0 100%)}}
+@keyframes bfL{0%,10%{left:100%;opacity:0}12%{opacity:1}42%{left:0;opacity:1}44%,74%{left:0;opacity:0}76%{opacity:1;left:0}94%{opacity:1}96%,100%{left:100%;opacity:0}}
+@keyframes bfT1{0%,30%{opacity:1}40%,80%{opacity:.25}92%,100%{opacity:1}}
+@keyframes bfT2{0%,20%{opacity:.25}35%,82%{opacity:1}95%,100%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.bfx .bf-b{animation:none;clip-path:inset(0 0 0 50%)}.bfx .bf-l{animation:none;left:50%}.bfx .bf-t{animation:none}}

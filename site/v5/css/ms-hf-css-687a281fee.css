@@ -1,0 +1,28 @@
+
+html body .ms-hx.ms-hf{aspect-ratio:16/8.6}
+html body .ms-hf .hf-st{opacity:0;animation:hfFade 17.5s cubic-bezier(.45,0,.25,1) infinite;will-change:opacity,transform}
+html body .ms-hf .hf-st.s0{animation-delay:0s}html body .ms-hf .hf-st.s1{animation-delay:3.5s}html body .ms-hf .hf-st.s2{animation-delay:7.0s}html body .ms-hf .hf-st.s3{animation-delay:10.5s}html body .ms-hf .hf-st.s4{animation-delay:14.0s}
+@keyframes hfFade{0%{opacity:0;transform:translateY(6px) scale(.99)}6%{opacity:1;transform:none}26%{opacity:1;transform:none}30%,100%{opacity:0}}
+html body .ms-hf .hf-st.s4{animation-name:hfFadeL}
+@keyframes hfFadeL{0%{opacity:0;transform:translateY(8px) scale(.985)}3%,22%{opacity:1;transform:none}26%,100%{opacity:0}}
+html body .ms-hf svg .hf-st{transform-box:view-box;transform-origin:50% 60%}
+html body .ms-hf .hf-tl{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:6px;background:rgba(31,36,33,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:6px;border-radius:99px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6);max-width:calc(100% - 24px)}
+html body .ms-hf .hf-tl span{position:relative;display:flex;align-items:center;gap:7px;padding:8px 13px 8px 8px;border-radius:99px;font:600 12.5px/1 Geist,system-ui,sans-serif;color:rgba(243,239,230,.55);white-space:nowrap;overflow:hidden;animation:hfChip 17.5s infinite}
+html body .ms-hf .hf-tl span i{font:600 10px/1 'Geist Mono',ui-monospace,monospace;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:rgba(243,239,230,.1);font-style:normal}
+html body .ms-hf .hf-tl span::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:#E2A23B;animation:hfBar 17.5s linear infinite;animation-delay:inherit}
+html body .ms-hf .hf-tl span:nth-child(2){animation-delay:3.5s}html body .ms-hf .hf-tl span:nth-child(3){animation-delay:7.0s}html body .ms-hf .hf-tl span:nth-child(4){animation-delay:10.5s}html body .ms-hf .hf-tl span:nth-child(5){animation-delay:14.0s}
+@keyframes hfChip{0%,20%{background:#F3EFE6;color:#1F2421}23%,100%{background:transparent;color:rgba(243,239,230,.55)}}
+@keyframes hfBar{0%{width:0}20%{width:100%}21%,100%{width:0}}
+html body .ms-hf .hf-tag{position:absolute;left:18px;top:16px;display:inline-flex;align-items:center;gap:8px;background:#fff;color:#1F2421;border-radius:99px;padding:8px 13px 8px 10px;font:700 12px/1 Geist,system-ui,sans-serif;box-shadow:0 10px 30px -14px rgba(31,36,33,.5)}
+html body .ms-hf .hf-tag i{width:8px;height:8px;border-radius:50%;background:#C2372B;box-shadow:0 0 0 4px rgba(194,55,43,.18);animation:hfRec 1.2s ease-in-out infinite}
+@keyframes hfRec{50%{opacity:.3}}
+html body .ms-hf .hf-ns{position:absolute;right:18px;top:16px;width:min(270px,34%)}
+html body .ms-hf .hf-n{text-align:left;position:absolute;right:0;top:0;width:100%;display:flex;flex-direction:column;gap:4px;background:#fff;border-radius:18px;padding:14px 16px;box-shadow:0 20px 40px -22px rgba(31,36,33,.5);opacity:0;animation:hfNote 17.5s infinite}
+html body .ms-hf .hf-n em{font:600 10.5px/1 'Geist Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#B5652F;font-style:normal}
+html body .ms-hf .hf-n b{font:800 19px/1.15 'Bricolage Grotesque',Geist,sans-serif;color:#1F2421}
+html body .ms-hf .hf-n small{font:400 13.5px/1.45 Geist,system-ui,sans-serif;color:#4d534f}
+html body .ms-hf .hf-n.n1{animation-delay:3.5s}html body .ms-hf .hf-n.n2{animation-delay:7.0s}html body .ms-hf .hf-n.n3{animation-delay:10.5s}html body .ms-hf .hf-n.n4{animation-delay:14.0s}
+@keyframes hfNote{0%{opacity:0;transform:translateX(14px)}4%,19%{opacity:1;transform:none}22%,100%{opacity:0;transform:translateX(-6px)}}
+@media(max-width:700px){html body .ms-hf .hf-ns{display:none}}
+@media(max-width:700px){html body .ms-hx.ms-hf{aspect-ratio:4/3.6}html body .ms-hf .hf-tl span{padding:7px;font-size:0;gap:0}html body .ms-hf .hf-tl span i{font-size:10px}html body .ms-hf .hf-tl{bottom:10px}}
+@media(prefers-reduced-motion:reduce){html body .ms-hf .hf-st,html body .ms-hf .hf-tl span,html body .ms-hf .hf-tl span::after{animation:none!important}html body .ms-hf .hf-st.s4{opacity:1}}

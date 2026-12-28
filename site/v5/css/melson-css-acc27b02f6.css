@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&display=swap');
+#kk .mh{position:relative;height:640vh;background:#141816;color:#F3EFE6}
+#kk .mh__pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#kk .mh__stage{position:absolute;inset:0}
+#kk .mh__v,#kk .mh__c{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#kk .mh__c{opacity:0}#kk .mh.is-canvas .mh__c{opacity:1}#kk .mh.is-canvas .mh__v{opacity:0}
+#kk .mh__shade{position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 55% at 50% 52%,rgba(12,14,13,.55),rgba(12,14,13,.15) 70%,rgba(12,14,13,0)),linear-gradient(0deg,rgba(12,14,13,.6),rgba(12,14,13,0) 28%)}
+#kk .mh__cm{position:absolute;width:26px;height:26px;border:1.5px solid rgba(243,239,230,.55);pointer-events:none}
+#kk .mh__cm.tl{left:22px;top:88px;border-right:0;border-bottom:0}#kk .mh__cm.tr{right:22px;top:88px;border-left:0;border-bottom:0}
+#kk .mh__cm.bl{left:22px;bottom:22px;border-right:0;border-top:0}#kk .mh__cm.br{right:22px;bottom:22px;border-left:0;border-top:0}
+#kk .mh__tag{position:absolute;right:58px;top:98px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(243,239,230,.7);background:rgba(20,24,22,.5);padding:6px 10px;border-radius:99px;backdrop-filter:blur(6px)}
+#kk .mh__txt{position:absolute;left:50%;top:50%;transform:translate(-50%,-46%);width:min(1240px,92vw);text-align:center}
+#kk .mh__cap{position:absolute;left:0;top:50%;width:100%;translate:0 -50%;opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .8s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+#kk .mh__cap.is-on{opacity:1;transform:none;pointer-events:auto}
+#kk .mh__k{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#E2A23B;margin-bottom:16px}
+#kk .mh__k i{width:28px;height:1.5px;background:#E2A23B;display:block}
+#kk .mh__h{font-family:'Archivo',system-ui,sans-serif;font-stretch:118%;font-size:clamp(36px,5.1vw,88px);line-height:.98;letter-spacing:-.025em;margin:0;font-weight:800;text-transform:uppercase}
+#kk .mh__h em{font-style:normal!important;font-family:inherit!important;font-weight:800!important;letter-spacing:inherit!important;color:#E2A23B}
+#kk .mh__h2{font-family:'Archivo',system-ui,sans-serif;font-stretch:112%;font-size:clamp(28px,3.8vw,60px);line-height:1;letter-spacing:-.02em;margin:0 auto;font-weight:800;max-width:15em;text-transform:uppercase}
+#kk .mh__p{font-size:clamp(15px,1.25vw,18px);line-height:1.6;color:rgba(243,239,230,.85);max-width:36em;margin:24px auto 0}
+#kk .mh__acts{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 20px;margin-top:30px}
+#kk .btn--light,#kk .btn--light span{background:#F3EFE6;color:#1F2421!important}#kk .btn--light{background:#F3EFE6!important}#kk .btn--light .dot{background:#E2A23B!important}
+#kk .btn--ghost,#kk .btn--ghost span,#kk .btn--ghost i{color:#F3EFE6!important}#kk .btn--ghost{border:1px solid rgba(243,239,230,.45)!important;background:transparent!important}
+#kk .mh__scroll{display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(243,239,230,.75)}
+#kk .mh__scroll i{width:18px;height:28px;border:1.5px solid rgba(243,239,230,.6);border-radius:10px;position:relative}
+#kk .mh__scroll i:after{content:"";position:absolute;left:50%;top:6px;width:2px;height:6px;margin-left:-1px;background:#E2A23B;border-radius:2px;animation:mhS 1.6s ease-in-out infinite}
+@keyframes mhS{0%{transform:translateY(0);opacity:1}70%{transform:translateY(9px);opacity:0}100%{opacity:0}}
+#kk .mh__rule{position:absolute;left:clamp(22px,6vw,96px);right:clamp(22px,6vw,96px);bottom:clamp(36px,6vh,56px);height:40px}
+#kk .mh__ticks{position:absolute;left:0;right:0;top:0;height:12px;background:repeating-linear-gradient(90deg,rgba(243,239,230,.45) 0 1px,transparent 1px 1%),repeating-linear-gradient(90deg,rgba(243,239,230,.7) 0 1.5px,transparent 1.5px 10%);background-size:100% 6px,100% 12px;background-repeat:no-repeat;background-position:0 0,0 0;border-top:1.5px solid rgba(243,239,230,.6)}
+#kk .mh__fill{position:absolute;left:0;top:-1.5px;height:3px;width:100%;background:#E2A23B;transform-origin:0 50%;transform:scaleX(0);box-shadow:0 0 18px rgba(226,162,59,.6)}
+#kk .mh__st{position:absolute;left:0;right:0;top:20px;margin:0;padding:0;list-style:none;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase}
+#kk .mh__st li{position:absolute;transform:translateX(0);color:rgba(243,239,230,.5);transition:color .3s;white-space:nowrap}
+#kk .mh__st li.on{color:#F3EFE6}#kk .mh__st li.on:before{content:"";position:absolute;left:0;top:-17px;width:7px;height:7px;border-radius:50%;background:#E2A23B;margin-left:-3px}
+#kk .mh__pct{position:absolute;right:0;top:-30px;font-size:12px;letter-spacing:.1em;color:#F3EFE6}
+#kk .mh__load{position:absolute;right:clamp(22px,6vw,96px);top:96px;display:flex;align-items:center;gap:10px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(243,239,230,.75);transition:opacity .5s}
+#kk .mh__load svg{width:26px;height:26px;transform:rotate(-90deg)}#kk .mh__load circle{fill:none;stroke:rgba(243,239,230,.25);stroke-width:3}
+#kk .mh__load circle+circle{stroke:#E2A23B;stroke-dasharray:100.5;stroke-dashoffset:100.5;transition:stroke-dashoffset .3s}
+#kk .mh__load.done{opacity:0;pointer-events:none}
+@media (max-width:760px){
+ #kk .mh{height:560vh}
+ #kk .mh__stage{inset:auto 0;top:76px;height:56.25vw}
+ #kk .mh__v,#kk .mh__c{object-fit:cover}
+ #kk .mh__pin{background:radial-gradient(120% 70% at 50% 40%,#232825,#141816)}
+ #kk .mh__shade{background:linear-gradient(0deg,rgba(20,24,22,.35),rgba(20,24,22,0) 40%)}
+ #kk .mh__cm,#kk .mh__tag{display:none}
+ #kk .mh__txt{left:20px;right:20px;width:auto;transform:none;top:calc(76px + 56.25vw + 26px)}
+ #kk .mh__cap{top:0;translate:none}
+ #kk .mh__h{font-size:clamp(34px,10.5vw,46px)}#kk .mh__h2{font-size:24px}#kk .mh__p{font-size:14.5px;margin-top:12px}
+ #kk .mh__acts{margin-top:18px}#kk .mh__rule{left:20px;right:20px;bottom:26px}#kk .mh__st li:not(.on){opacity:0}
+ #kk .mh__load{right:20px;top:auto;bottom:80px}
+}
+@media (prefers-reduced-motion:reduce){#kk .mh__cap{transition:none}}
+
+/* bouw-typografie site-breed: Archivo, rechtop, geen cursief */
+#kk .h1,#kk .h2,#kk h1,#kk h2,#kk .ft__h,#kk .kd-h{font-family:'Archivo',system-ui,sans-serif!important;font-stretch:110%;letter-spacing:-.02em!important}
+#kk .h1 em,#kk .h2 em,#kk h1 em,#kk h2 em,#kk .ft__h em,#kk mark,#kk .kd-h mark{font-style:normal!important;font-family:inherit!important}
+
+#kk .mh__plan{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .6s ease}
+#kk .mh.is-plan .mh__plan{opacity:1;pointer-events:auto}
+#kk .mh.is-plan .mh__shade{opacity:.25}
+#kk .mh__shade{transition:opacity .6s}
+#kk .mh__fl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease}
+#kk .mh.is-f1 .mh__fl{opacity:1}
+#kk .mh__pins{position:absolute;inset:0}
+#kk .mh__spot{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;padding:5px 12px 5px 5px;border-radius:99px;background:rgba(20,24,22,.78);color:#F3EFE6;font:600 12.5px/1 'Archivo',system-ui,sans-serif;letter-spacing:.02em;box-shadow:0 6px 20px -8px rgba(0,0,0,.6),0 0 0 1px rgba(243,239,230,.18);backdrop-filter:blur(6px);cursor:pointer;opacity:0;scale:.6;transition:opacity .35s,scale .45s cubic-bezier(.2,1.4,.3,1),background .25s;white-space:nowrap}
+#kk .mh__spot i{width:20px;height:20px;border-radius:50%;background:#E2A23B;position:relative;flex:none}
+#kk .mh__spot i:after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid rgba(226,162,59,.7);animation:mhP 2s ease-out infinite}
+@keyframes mhP{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.5);opacity:0}}
+#kk .mh__spot.on,#kk .mh__spot:hover{background:#E2A23B;color:#1F2421}#kk .mh__spot.on i,#kk .mh__spot:hover i{background:#1F2421}
+#kk .mh.is-plan .mh__spot.vis{opacity:1;scale:1}
+#kk .mh__floors{position:absolute;left:50%;top:92px;transform:translateX(-50%);display:flex;gap:4px;padding:5px;border-radius:99px;background:rgba(20,24,22,.75);backdrop-filter:blur(10px);box-shadow:0 0 0 1px rgba(243,239,230,.15)}
+#kk .mh__floors button{padding:10px 18px;border-radius:99px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,239,230,.75)}
+#kk .mh__floors button.on{background:#F3EFE6;color:#1F2421}
+#kk .mh__panel{position:absolute;right:clamp(16px,3vw,40px);top:50%;width:min(360px,90vw);transform:translate(20px,-50%);opacity:0;pointer-events:none;transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1);background:#F3EFE6;color:#1F2421;border-radius:18px;padding:26px 24px 22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.7)}
+#kk .mh__panel.on{opacity:1;transform:translate(0,-50%);pointer-events:auto}
+#kk .mh__x{position:absolute;right:12px;top:10px;width:32px;height:32px;border-radius:50%;font-size:20px;line-height:1;color:#5E645F}
+#kk .mh__pk{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#A1661E}
+#kk .mh__panel h3{font:800 28px/1 'Archivo',system-ui,sans-serif;font-stretch:112%;text-transform:uppercase;letter-spacing:-.01em;margin:8px 0 10px}
+#kk .mh__panel p{font-size:14.5px;line-height:1.55;color:#4A504C;margin:0 0 16px}
+#kk .mh__chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+#kk .mh__chips a{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:99px;background:#fff;box-shadow:inset 0 0 0 1px #D9D4C9;font-size:13px;font-weight:600;transition:background .2s,color .2s}
+#kk .mh__chips a:hover{background:#1F2421;color:#F3EFE6}
+#kk .mh__chips a:after{content:"→";opacity:.5}
+#kk .mh__studio{display:block;font-weight:700;font-size:14px;color:#1F2421;border-top:1px solid #DDD8CD;padding-top:14px;margin-bottom:14px}
+#kk .mh__pcta{width:100%;justify-content:center}
+#kk .mh.is-plan .mh__txt{top:auto;bottom:118px;transform:translateX(-50%)}
+#kk .mh.is-plan .mh__cap--plan .mh__h2{font-size:clamp(22px,2.2vw,32px)}
+@media (max-width:760px){
+ #kk .mh__plan{inset:auto 0;top:76px;height:56.25vw}
+ #kk .mh__floors{top:calc(56.25vw + 10px)}
+ #kk .mh__spot{padding:4px;font-size:0;gap:0}#kk .mh__spot i{width:16px;height:16px}
+ #kk .mh__panel{position:fixed;left:12px;right:12px;width:auto;top:auto;bottom:12px;transform:translateY(20px)}#kk .mh__panel.on{transform:none}
+ #kk .mh.is-plan .mh__txt{top:calc(76px + 56.25vw + 70px);bottom:auto;transform:none}
+}
+
+#kk .logo__s{font-family:'Geist Mono',ui-monospace,monospace!important;font-style:normal!important;font-size:9.5px!important;letter-spacing:.16em!important;text-transform:uppercase}
+#kk .logo__w{font-family:'Archivo',system-ui,sans-serif!important;font-weight:800!important;font-stretch:118%;letter-spacing:.06em!important}
+
+#kk .laser{display:none!important}
+
+@media (min-width:761px){#kk .mh__h>span,#kk .mh__h>em{white-space:nowrap}}
+
+#kk .mh__p{display:block;width:100%;max-width:none;margin:22px auto 0 !important;padding:0;text-align:center;text-wrap:balance}
+#kk .mh__p .mh__br{display:none}
+@media (min-width:1100px){#kk .mh__p>span{white-space:nowrap}#kk .mh__p .mh__br{display:inline}}
+#kk .mh__acts{justify-content:center}
+#kk .mh__acts{margin-top:34px}@media (max-width:760px){#kk .mh__acts{margin-top:20px}}
+
+#kk .mh__p b{color:#E2A23B;font-weight:700}
+
+#kk .mh__g{display:inline-flex;align-items:center;gap:10px;margin:22px auto 0;padding:9px 16px 9px 12px;border-radius:999px;background:rgba(243,239,230,.07);border:1px solid rgba(243,239,230,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#F3EFE6;text-decoration:none;font-size:14px;line-height:1;transition:background .3s,border-color .3s,transform .3s}
+#kk .mh__g:hover{background:rgba(243,239,230,.12);border-color:rgba(226,162,59,.5);transform:translateY(-1px)}
+#kk .mh__g:focus-visible{outline:2px solid #E2A23B;outline-offset:3px}
+#kk .mh__gG{width:20px;height:20px;flex:none}
+#kk .mh__g b{font-family:Archivo,sans-serif;font-weight:800;font-size:16px;color:#F3EFE6}
+#kk .mh__gs{display:inline-flex;gap:2px}#kk .mh__gs svg{width:15px;height:15px;fill:#FBBC05}
+#kk .mh__g small{font-size:13px;color:rgba(243,239,230,.75)}
+#kk .mh__acts{margin-top:26px}
+@media (max-width:760px){#kk .mh__g{margin-top:14px;padding:7px 13px 7px 10px}#kk .mh__acts{margin-top:16px}}
+
+/* hero: belknop naast de CTA, "scroll en bouw mee" gecentreerd eronder */
+#bouw .mh__tel{display:inline-flex;align-items:center;gap:9px;padding:15px 22px;border-radius:99px;color:#F3EFE6;box-shadow:inset 0 0 0 1.5px rgba(243,239,230,.45);font-weight:600;text-decoration:none;transition:box-shadow .25s,background .25s,color .25s}
+#bouw .mh__tel:hover{background:#E2A23B;color:#1F2421;box-shadow:inset 0 0 0 1.5px #E2A23B}
+#bouw .mh__tel svg{color:#E2A23B}#bouw .mh__tel:hover svg{color:#1F2421}
+#bouw .mh__acts .mh__scroll{flex-basis:100%;justify-content:center;margin-top:22px}
+#bouw .mh__h{font-size:clamp(44px,7.4vw,128px);line-height:.92}
+
+/* ruimte-paneel v2: beeld, genummerde diensten, twee acties, vorige/volgende */
+#bouw .mh__panel{width:min(400px,92vw)!important;padding:0!important;overflow:hidden;border-radius:22px!important;background:#F3EFE6;box-shadow:0 40px 80px -30px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.4)!important}
+#bouw .mh__pimg{position:relative;aspect-ratio:16/9;background:#2B322D;overflow:hidden}
+#bouw .mh__pimg img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .5s,transform 1.2s cubic-bezier(.22,1,.36,1)}
+#bouw .mh__panel.mhld .mh__pimg img{opacity:.25;transform:scale(1.04)}
+#bouw .mh__pimg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,24,22,.45),transparent 40%,transparent 70%,rgba(20,24,22,.35))}
+#bouw .mh__pk{position:absolute;left:14px;top:14px;z-index:2;background:rgba(20,24,22,.75);color:#F3EFE6!important;padding:6px 10px;border-radius:99px;font-size:10px!important;letter-spacing:.14em}
+#bouw .mh__x{position:absolute!important;right:12px;top:12px;z-index:2;width:34px;height:34px;border-radius:50%;background:rgba(243,239,230,.92)!important;color:#1F2421;font-size:18px;display:grid;place-items:center}
+#bouw .mh__pb{padding:18px 22px 16px}
+#bouw .mh__panel h3{margin:0 0 6px!important;font-size:26px!important}
+#bouw .mh__panel p{margin:0 0 14px!important}
+#bouw .mh__pl{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#A85A34;margin-bottom:6px}
+#bouw .mh__chips{display:block!important;margin:0 0 14px!important;border-top:1px solid #DDD8CD}
+#bouw .mh__chips a{display:grid!important;grid-template-columns:30px 1fr auto;align-items:center;padding:9px 2px!important;border-radius:0!important;background:none!important;box-shadow:none!important;border-bottom:1px solid #DDD8CD;font-size:14.5px!important;font-weight:600;color:#1F2421;text-decoration:none;transition:padding .25s,color .25s!important}
+#bouw .mh__chips a:after{display:none!important}
+#bouw .mh__chips a em{font:500 11px 'Geist Mono',ui-monospace,monospace;font-style:normal;color:#9A948A}
+#bouw .mh__chips a i{font-style:normal;color:#E2A23B;transition:transform .25s}
+#bouw .mh__chips a:hover{padding-left:8px!important;color:#A85A34!important}#bouw .mh__chips a:hover i{transform:translateX(3px)}
+#bouw .mh__pa{display:grid;gap:8px}
+#bouw .mh__studio{display:flex!important;justify-content:space-between;align-items:center;border:0!important;margin:0!important;padding:13px 16px!important;border-radius:14px;background:#E2A23B;color:#1F2421!important;font-weight:700;text-decoration:none}
+#bouw .mh__studio:hover{background:#EDB458}
+#bouw .mh__pcta{display:flex!important;align-items:center;justify-content:center;gap:9px;padding:13px 16px;border-radius:14px;background:#1F2421!important;color:#F3EFE6!important;font-weight:600;text-decoration:none}
+#bouw .mh__pcta span{background:none!important;color:inherit!important}#bouw .mh__pcta .dot{width:7px;height:7px;border-radius:2px;background:#E2A23B!important}
+#bouw .mh__pcta:hover{background:#2E3430!important}
+#bouw .mh__nav{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+#bouw .mh__nav button{width:36px;height:36px;border-radius:50%;box-shadow:inset 0 0 0 1px #CFC9BD;color:#1F2421;font-size:16px;transition:background .2s}
+#bouw .mh__nav button:hover{background:#1F2421;color:#F3EFE6}
+#bouw .mh__nav span{font-size:11px;letter-spacing:.14em;color:#7A7F7B}
+#kk .btn--light span{background:none!important}
+@media (max-width:900px){#bouw .mh__pimg{aspect-ratio:21/9}#bouw .mh__pb{padding:14px 16px}#bouw .mh__chips a{padding:7px 2px!important;font-size:13.5px!important}}
+#bouw .mh__pimg{aspect-ratio:2.1/1}
+#bouw .mh__chips{display:grid!important;grid-template-columns:1fr 1fr;column-gap:14px}
+#bouw .mh__chips a{grid-template-columns:24px 1fr auto;font-size:13.5px!important;padding:8px 0!important}
+#bouw .mh__panel{max-height:calc(100vh - 150px);overflow-y:auto;scrollbar-width:thin}
+#bouw .mh__pb{padding:16px 20px 14px}
+
+/* verhaal-stappen: kort, groot, oker accent, goed leesbaar */
+#bouw .mh__h2{font-size:clamp(34px,5vw,84px)!important;line-height:.98!important;max-width:16ch;margin:0 auto!important;text-shadow:0 4px 30px rgba(0,0,0,.55),0 1px 2px rgba(0,0,0,.4)}
+#bouw .mh__h2 em{font-style:normal;color:#E2A23B}
+#bouw .mh__k{display:inline-flex!important;align-items:center;gap:10px;background:rgba(20,24,22,.82);color:#E2A23B!important;padding:8px 14px;border-radius:99px;font-size:12px!important;letter-spacing:.16em;margin-bottom:18px;box-shadow:0 0 0 1px rgba(226,162,59,.35)}
+#bouw .mh__k i{background:#E2A23B!important}
+#bouw .mh__cap:not(.is-on) .mh__h2{opacity:0}
+#bouw .mh__cap.is-on .mh__h2{animation:mhIn .9s cubic-bezier(.22,1,.36,1) both}
+@keyframes mhIn{from{opacity:0;transform:translateY(28px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+
+#bouw .mh__h2 em{font-family:inherit!important;font-weight:inherit!important;font-stretch:inherit!important;letter-spacing:inherit!important}
+
+/* hero-knoppen volgens het knoppensysteem */
+#bouw .mh__acts .btn--light{background:#E2A23B!important;color:#1F2421!important;transition:background .25s,color .25s}
+#bouw .mh__acts .btn--light::before{display:none!important}
+#bouw .mh__acts .btn--light span{color:inherit!important;background:none!important}
+#bouw .mh__acts .btn--light .dot{background:#1F2421!important}
+#bouw .mh__acts .btn--light:hover{background:#F3EFE6!important;color:#1F2421!important}
+#bouw .mh__acts .btn--light:hover .dot{background:#E2A23B!important}
+#bouw .mh__tel{background:transparent!important;color:#F3EFE6!important;box-shadow:inset 0 0 0 1.5px rgba(243,239,230,.45)!important}
+#bouw .mh__tel::before{display:none!important}
+#bouw .mh__tel span{color:inherit!important}#bouw .mh__tel svg{color:#E2A23B!important}
+#bouw .mh__tel:hover{background:#F3EFE6!important;color:#1F2421!important;box-shadow:inset 0 0 0 1.5px #F3EFE6!important}
+#bouw .mh__tel:hover svg{color:#1F2421!important}
+/* ruimte-paneel: plaatsbezoek primair, 3D secundair */
+#bouw .mh__pcta{background:#E2A23B!important;color:#1F2421!important}
+#bouw .mh__pcta .dot{background:#1F2421!important}
+#bouw .mh__pcta:hover{background:#1F2421!important;color:#F3EFE6!important}
+#bouw .mh__pcta:hover .dot{background:#E2A23B!important}
+#bouw .mh__studio{background:transparent!important;box-shadow:inset 0 0 0 1.5px #1F2421;color:#1F2421!important}
+#bouw .mh__studio:hover{background:#1F2421!important;color:#F3EFE6!important}
+#bouw .mh__pa{grid-template-columns:1fr}
+#bouw .mh__pa .mh__pcta{order:-1}
+
+/* plan-stap (schoon): titel gecentreerd boven de meetlat, verdiepingen linksboven */
+#bouw.is-plan .mh__txt{inset:0!important;width:auto!important;transform:none!important;pointer-events:none}
+#bouw .mh__cap.mh__cap--plan{position:absolute!important;left:0!important;right:0!important;top:auto!important;bottom:118px!important;width:auto!important;translate:none!important;margin:0!important;text-align:center!important}
+#bouw .mh__cap--plan .mh__k{justify-content:center!important}
+#bouw .mh__cap--plan .mh__h2{max-width:none!important;width:auto!important;margin:0 auto!important;text-align:center!important;white-space:normal;font-size:clamp(24px,2.6vw,40px)!important}
+#bouw .mh__floors{left:clamp(24px,3vw,48px)!important;top:96px!important;bottom:auto!important;transform:none!important;flex-direction:row;z-index:6}
+/* plan: beeld start onder de header, zodat het huis niet afgeknipt wordt */
+@media (max-width:900px){#bouw .mh__cap.mh__cap--plan{bottom:auto!important;top:calc(76px + 56.25vw + 70px)!important}#bouw.is-plan .mh__stage{top:0}}
+
+/* plan-stap: volledig scherm (zoals vroeger), titel gecentreerd boven de meetlat */
+@media(min-width:901px){#bouw.is-plan .mh__cap.mh__cap--plan{bottom:118px!important}}
+@media(min-width:901px){#bouw.is-plan .mh__txt{background:linear-gradient(180deg,transparent 68%,rgba(18,22,19,.62) 100%)}}
+.mld{width:min(46vw,210px);height:auto;display:block;margin:0 auto;overflow:visible}
+.mld__h,.mld__m{fill:none;stroke:#8A918C;stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:mldL 1.1s cubic-bezier(.6,.1,.2,1) .05s forwards}
+.mld__m{animation-delay:.25s}
+.lt{opacity:0;transform-box:fill-box;transform-origin:50% 50%;animation:mldT .5s cubic-bezier(.2,.9,.2,1.2) var(--d) forwards}
+.lt--o{fill:none;stroke:#8A918C;stroke-width:1}.lt--f{fill:#1F2421}
+.lt--a{fill:#E2A23B}
+.mld__w{fill:#1F2421;opacity:0;animation:mldF .7s ease 1.45s forwards}.mld__s{fill:#8A918C;opacity:0;animation:mldF .7s ease 1.7s forwards}
+@keyframes mldL{to{stroke-dashoffset:0}}@keyframes mldT{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:none}}@keyframes mldF{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ld__fan,.ld .ldp,.ld .mk--ld{display:none!important}
+@media (prefers-reduced-motion:reduce){.mld *{animation-duration:.01s!important;animation-delay:0s!important}}
+/* MELSON menu: bouwplan in doorsnede. Donker, rasterlijnen, verdiepingen met peilmaten, laserlijn bij openen */
+.kk .menu.menu{background:#171B19!important;color:#F3EFE6;clip-path:inset(0 0 100% 0)!important;transition:clip-path .95s cubic-bezier(.77,0,.18,1)!important}
+.kk .menu.menu.on{clip-path:inset(0 0 0 0)!important}
+.kk .menu.menu::before{background:linear-gradient(rgba(226,162,59,.07) 1px,transparent 1px) 0 0/100% 48px,linear-gradient(90deg,rgba(226,162,59,.07) 1px,transparent 1px) 0 0/48px 100%,radial-gradient(120% 80% at 80% 100%,rgba(226,162,59,.10),transparent 60%)!important;opacity:1!important}
+.kk .menu.menu::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:#E2A23B;box-shadow:0 0 18px 3px rgba(226,162,59,.55);pointer-events:none;opacity:0;z-index:6}
+.kk .menu.menu.on::after{animation:msLaser 1s cubic-bezier(.77,0,.18,1) both}
+@keyframes msLaser{0%{top:0;opacity:1}85%{top:100%;opacity:1}100%{top:100%;opacity:0}}
+.kk .menu .menu__roll{display:none!important}
+.kk .menu .menu__img{display:none!important}
+.kk .menu .menu__wm{color:#E2A23B!important;opacity:.07!important;transform:none!important;right:3vw!important;bottom:-6vh!important;width:30vw!important}
+.kk .menu .menu__in{grid-template-columns:1.15fr .85fr!important;align-items:start}
+/* verdiepingen */
+.kk .menu .menu__nav{display:flex;flex-direction:column;border-bottom:3px solid #E2A23B;position:relative;padding-bottom:0}
+.kk .menu .menu__nav::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:8px;background:repeating-linear-gradient(135deg,rgba(226,162,59,.55) 0 2px,transparent 2px 7px)}
+.kk .menu .menu__nav a{display:grid!important;grid-template-columns:84px 1fr auto;align-items:center;gap:0 14px;padding:13px 10px 13px 0!important;border-top:1px dashed rgba(243,239,230,.16);
+  font-family:'Archivo',system-ui,sans-serif!important;font-weight:800!important;font-stretch:112%;text-transform:uppercase;letter-spacing:-.01em!important;font-size:clamp(26px,3.3vw,48px)!important;line-height:1!important;color:#F3EFE6!important;position:relative;overflow:hidden}
+.kk .menu .menu__nav a::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(226,162,59,.13) 0 2px,transparent 2px 9px);transform:scaleY(0);transform-origin:bottom;transition:transform .45s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.kk .menu .menu__nav a:hover::before,.kk .menu .menu__nav a:focus-visible::before{transform:none}
+.kk .menu .menu__nav a::after{display:none!important}
+.kk .menu .menu__nav a small{font:500 0/1 'Geist Mono',ui-monospace,monospace!important;color:transparent!important;width:auto!important;position:relative}
+.kk .menu .menu__nav a small::after{font-size:11px;letter-spacing:.12em;color:#E2A23B;display:inline-flex;align-items:center;gap:6px}
+.kk .menu .menu__nav a:nth-child(1) small::after{content:"▾ +15,00"}
+.kk .menu .menu__nav a:nth-child(2) small::after{content:"▾ +12,00"}
+.kk .menu .menu__nav a:nth-child(3) small::after{content:"▾ +9,00"}
+.kk .menu .menu__nav a:nth-child(4) small::after{content:"▾ +6,00"}
+.kk .menu .menu__nav a:nth-child(5) small::after{content:"▾ +3,00"}
+.kk .menu .menu__nav a:nth-child(6) small::after{content:"▾ ±0,00"}
+.kk .menu .menu__nav a .menu__sw{display:none!important}
+.kk .menu .menu__nav a span{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#F3EFE6!important;transform:translateY(110%);transition:transform .8s cubic-bezier(.22,1,.36,1),color .3s!important;font-style:normal!important}
+.kk .menu .menu__nav a:hover span,.kk .menu .menu__nav a:focus-visible span{color:#E2A23B!important}
+.kk .menu.on .menu__nav a span{transform:none}
+/* gebouw groeit van de grond naar boven */
+.kk .menu.on .menu__nav a:nth-child(6) span{transition-delay:.25s!important}
+.kk .menu.on .menu__nav a:nth-child(5) span{transition-delay:.31s!important}
+.kk .menu.on .menu__nav a:nth-child(4) span{transition-delay:.37s!important}
+.kk .menu.on .menu__nav a:nth-child(3) span{transition-delay:.43s!important}
+.kk .menu.on .menu__nav a:nth-child(2) span{transition-delay:.49s!important}
+.kk .menu.on .menu__nav a:nth-child(1) span{transition-delay:.55s!important}
+.kk .menu .menu__nav a .menu__meta{font:500 11px/1.2 'Geist Mono',ui-monospace,monospace!important;letter-spacing:.14em;color:rgba(243,239,230,.5)!important;text-transform:uppercase;text-align:right}
+.kk .menu .menu__nav a:hover .menu__meta{color:#F3EFE6!important}
+.kk .menu .menu__nav a .menu__chip,.kk .menu .menu__go{display:none!important}
+.kk .menu .menu__nav a:hover{padding-left:0!important}
+/* zijkolommen = materiaallijst */
+.kk .menu .menu__side{padding-top:8px}
+.kk .menu .menu__svc small,.kk .menu .menu__here small{color:#E2A23B!important;font-family:'Geist Mono',ui-monospace,monospace!important;letter-spacing:.16em;font-size:11px!important}
+.kk .menu .menu__svc small::before,.kk .menu .menu__here small::before{background:#E2A23B!important}
+.kk .menu .menu__svc a{color:rgba(243,239,230,.86)!important;border-bottom:1px solid rgba(243,239,230,.1)!important;font-size:15px!important;position:relative;transition:color .25s,padding .35s cubic-bezier(.22,1,.36,1)!important}
+.kk .menu .menu__svc a:hover,.kk .menu .menu__svc a:focus-visible{color:#E2A23B!important;padding-left:14px!important}
+.kk .menu .menu__svc a::before{content:"";position:absolute;left:0;top:50%;width:8px;height:1.5px;background:#E2A23B;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.kk .menu .menu__svc a:hover::before{transform:none}
+.kk .menu .menu__svc a.menu__all{color:#E2A23B!important;border-bottom:0!important}
+.kk .menu .menu__here a{color:#F3EFE6!important;border-color:rgba(243,239,230,.22)!important;background:transparent!important}
+.kk .menu .menu__here a:hover{border-color:#E2A23B!important;color:#E2A23B!important}
+.kk .menu .menu__f,.kk .menu .menu__f a{color:rgba(243,239,230,.8)!important}
+.kk .menu .menu__f .btn{background:#E2A23B!important;color:#1F2421!important}
+.kk .menu .menu__mk{color:#F3EFE6}
+/* header boven het open menu */
+.kk.ms-mo .hd .logo .mk{color:#F3EFE6!important}
+.kk.ms-mo .hd .logo__w{color:#F3EFE6!important}
+.kk.ms-mo .hd .menu-b{background:#E2A23B!important;color:#1F2421!important}
+.kk.ms-mo .hd nav,.kk.ms-mo .hd .hd__nav{opacity:0;pointer-events:none}
+@media (max-width:900px){.kk .menu .menu__in{grid-template-columns:1fr!important}.kk .menu .menu__nav a{grid-template-columns:62px 1fr;font-size:clamp(24px,7vw,36px)!important}.kk .menu .menu__nav a .menu__meta{display:none}}
+@media (prefers-reduced-motion:reduce){.kk .menu.menu,.kk .menu .menu__nav a span{transition:none!important}.kk .menu.menu.on::after{animation:none}}
+.kk .menu .menu__side .menu__img,.kk .menu #menuFrame,.kk .menu .menu__cap{display:none!important}
+.kk .menu .menu__svc a{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+/* taalkeuze + knop in de header leesbaar op het donkere menu */
+.kk.ms-mo .hd .lang button{color:#F3EFE6!important;background:transparent!important}
+.kk.ms-mo .hd .lang button.on{box-shadow:inset 0 -2px 0 #E2A23B!important}
+.kk.ms-mo .hd .btn--ink{background:#F3EFE6!important;color:#1F2421!important}
+.kk .menu .menu__nav a small::after{white-space:nowrap}
+.kk.ms-mo .hd,.kk.ms-mo .hd.scrolled,.kk.ms-mo .hd.is-s{background:#171B19!important;box-shadow:none!important;border-color:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.kk.ms-mo .hd::before,.kk.ms-mo .hd::after{opacity:0!important}
+@media (max-width:900px){.kk .menu .menu__nav a{grid-template-columns:78px 1fr!important}.kk .menu .menu__nav a small::after{font-size:10.5px}}
+/* header-logo: kleiner en gecentreerd, niet tegen de bovenrand */
+.kk .hd .logo{display:flex!important;align-items:center!important;align-self:center!important;margin-top:2px!important}
+.kk .hd .logo .mk{width:34px!important;height:39px!important}
+/* footer: MELSON als één woord in pixelcellen, zoals het huis in het logo */
+.kk .ft__word.ft__word--px{display:block!important;width:min(1240px,92vw)!important;margin:clamp(50px,7vw,96px) auto 28px!important;font-size:0!important;line-height:0!important}
+.kk .ft__word--px .ft__px{display:block;width:100%;height:auto}
+@keyframes ftPx{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.kk .ft__word--px .ft__px rect{animation:none}}
+
+
+/* ===== MELSON knoppensysteem =====
+   primair  = oker, donkere tekst  → hover: donker (op licht) / kalk (op donker)
+   secundair = rand, geen vulling  → hover: gevuld */
+html body .kk .hd .btn--ink{background:#E2A23B!important;color:#1F2421!important;box-shadow:none!important;transition:background .25s,color .25s!important}
+html body .kk .hd .btn--ink *{color:inherit!important}
+html body .kk .hd .btn--ink .dot{background:#1F2421!important}
+html body .kk .hd .btn--ink::before,html body .kk .hd .menu-b::before{display:none!important}
+html body .kk .hd .btn--ink:hover{background:#1F2421!important;color:#F3EFE6!important}
+html body .kk .hd .btn--ink:hover .dot{background:#E2A23B!important}
+html body .kk .hd .menu-b{background:transparent!important;color:#1F2421!important;box-shadow:inset 0 0 0 1.5px rgba(31,36,33,.35)!important;transition:background .25s,color .25s,box-shadow .25s!important}
+html body .kk .hd .menu-b span,html body .kk .hd .menu-b i{color:inherit!important}
+html body .kk .hd .menu-b:hover{background:#1F2421!important;color:#F3EFE6!important;box-shadow:inset 0 0 0 1.5px #1F2421!important}
+/* header op donker (hero, donkere secties, open menu) */
+html body .kk .hd.dark .btn--ink:hover,html body .kk.ms-mo .hd .btn--ink:hover{background:#F3EFE6!important;color:#1F2421!important}
+html body .kk .hd.dark .btn--ink:hover .dot,html body .kk.ms-mo .hd .btn--ink:hover .dot{background:#E2A23B!important}
+html body .kk .hd.dark .menu-b,html body .kk.kk.ms-mo .hd .menu-b{color:#F3EFE6!important;box-shadow:inset 0 0 0 1.5px rgba(243,239,230,.45)!important;background:transparent!important}
+html body .kk .hd.dark .menu-b:hover,html body .kk.kk.ms-mo .hd .menu-b:hover{background:#F3EFE6!important;color:#1F2421!important;box-shadow:inset 0 0 0 1.5px #F3EFE6!important}
+html body .kk.ms-mo .hd .btn--ink{background:#E2A23B!important;color:#1F2421!important}
+html body .kk.ms-mo .hd .btn--ink:hover{background:#F3EFE6!important;color:#1F2421!important}
+/* knop onderaan in het open menu = primair */
+html body .kk .menu .menu__f .btn{background:#E2A23B!important;color:#1F2421!important;transition:background .25s,color .25s!important}
+html body .kk .menu .menu__f .btn::before{display:none!important}
+html body .kk .menu .menu__f .btn *{color:inherit!important}
+html body .kk .menu .menu__f .btn .dot{background:#1F2421!important}
+html body .kk .menu .menu__f .btn:hover{background:#F3EFE6!important;color:#1F2421!important}
+
+/* header boven de hero: geen donkere balk, zachte verloop-schaduw */
+html body .kk .hd.dark::before{background:linear-gradient(180deg,rgba(15,18,16,.72),rgba(15,18,16,.35) 60%,transparent)!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html body .kk .hd.dark .hd__nav,html body .kk .hd.dark nav.hd__nav{background:rgba(20,24,22,.55)!important;-webkit-backdrop-filter:blur(14px)!important;backdrop-filter:blur(14px)!important;box-shadow:inset 0 0 0 1px rgba(243,239,230,.12)!important}

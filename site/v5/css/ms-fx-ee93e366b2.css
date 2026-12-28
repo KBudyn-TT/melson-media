@@ -1,0 +1,13 @@
+/* MELSON fx: voor/na-wipe, kaart-reveal, pixel-woordmerk */
+.ms-wsc .ms-wb,.ms-phf .ms-af{opacity:1!important;clip-path:inset(0 100% 0 0);transition:clip-path 1.4s cubic-bezier(.77,0,.18,1)!important}
+.ms-wsc::after,.ms-phf::after{content:"";position:absolute;top:0;bottom:0;left:0;width:3px;background:#E2A23B;box-shadow:0 0 18px 2px rgba(226,162,59,.6);z-index:3;opacity:0;transform:translateX(-4px);transition:left 1.4s cubic-bezier(.77,0,.18,1),opacity .3s}
+.ms-wsc.ms-on .ms-wb,.ms-phf.ms-on .ms-af,a:hover .ms-wsc .ms-wb,.rule:hover .ms-wsc .ms-wb,.ms-ph:hover .ms-af{clip-path:inset(0 0 0 0)}
+.ms-wsc.ms-go::after,.ms-phf.ms-go::after{opacity:1}
+.ms-wsc.ms-on::after,.ms-phf.ms-on::after{left:100%}
+.ms-wsc .ms-tg,.ms-phf .ms-tg{position:absolute!important;left:10px!important;bottom:10px!important;z-index:4!important;display:inline-block!important;font:600 10px/1 "Geist Mono",ui-monospace,monospace!important;letter-spacing:.14em!important;text-transform:uppercase!important;background:rgba(20,24,22,.82)!important;color:#F3EFE6!important;padding:7px 10px!important;border-radius:99px!important;margin:0!important;width:auto!important;height:auto!important;transition:background .4s,color .4s}
+.ms-wsc.ms-on .ms-tg,.ms-phf.ms-on .ms-tg{background:#E2A23B!important;color:#1F2421!important}
+.ms-rv{opacity:0;transform:translateY(46px) scale(.97);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform 1.1s cubic-bezier(.22,1,.36,1)}
+.ms-rv.ms-in{opacity:1;transform:none}
+.ft__px rect{transition:transform 1.6s cubic-bezier(.16,1,.3,1),opacity .9s ease;transform-box:fill-box;transform-origin:center;animation:none!important}
+.ft__px:not(.ms-in) rect{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(.4)}
+@media (prefers-reduced-motion:reduce){.ms-rv{opacity:1;transform:none}.ft__px rect{transition:none}.ft__px:not(.ms-in) rect{opacity:1;transform:none}}

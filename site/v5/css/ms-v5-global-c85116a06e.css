@@ -1,0 +1,26 @@
+
+/* MELSON v5 · gecentreerde hero's + Google-badge */
+.ms-g5w{display:flex;justify-content:center;margin-top:20px}
+.ms-g5{display:inline-flex;align-items:center;gap:9px;padding:8px 14px 8px 11px;border-radius:99px;background:#fff;color:#1F2421!important;text-decoration:none!important;font:600 14px/1 Geist,system-ui,sans-serif;box-shadow:0 0 0 1px rgba(31,36,33,.08),0 14px 30px -18px rgba(31,36,33,.55);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.ms-g5:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(226,162,59,.6),0 18px 34px -18px rgba(31,36,33,.6)}
+.ms-g5 svg{width:19px;height:19px;flex:none}
+.ms-g5 b{font:800 17px/1 'Archivo','Bricolage Grotesque',Geist,sans-serif;letter-spacing:-.01em}
+.ms-g5 .st{color:#E2A23B;letter-spacing:1px;font-size:13px}
+.ms-g5 .tx{color:#5d625e}
+.ms-g5 .ar{color:#8A918C;font-size:13px}
+.ms-g5:focus-visible{outline:2px solid #E2A23B;outline-offset:3px}
+html[lang^=fr] .ms-g5 [data-ln="nl"],html[lang^=fr] .ms-g5 [data-ln="en"],html[lang^=en] .ms-g5 [data-ln="nl"],html[lang^=en] .ms-g5 [data-ln="fr"],html:not([lang^=fr]):not([lang^=en]) .ms-g5 [data-ln="fr"],html:not([lang^=fr]):not([lang^=en]) .ms-g5 [data-ln="en"]{display:none}
+/* hero: headline in het midden, tekst eronder, beeld eronder */
+html body #kd-root .dv-top:not(.ms-h2) .dv-grid{grid-template-columns:minmax(0,1fr)!important;justify-items:center!important;text-align:center!important;gap:clamp(30px,4vw,54px)!important}
+html body #kd-root .dv-top:not(.ms-h2) .dv-grid>div:first-child{max-width:900px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
+html body #kd-root .dv-top .kd-h{text-wrap:balance;margin-left:auto!important;margin-right:auto!important}
+html body #kd-root .dv-top .sv-lead{max-width:690px;margin-left:auto!important;margin-right:auto!important;text-wrap:pretty}
+html body #kd-root .dv-top .sv-btns,html body #kd-root .dv-top .sv-proof,html body #kd-root .dv-top.ms-h2 .sv-btns,html body #kd-root .dv-top.ms-h2 .sv-proof{justify-content:center!important}
+html body #kd-root .dv-top:not(.ms-h2) .dv-stage{width:min(1080px,100%)!important;margin:0 auto!important}
+html body #kd-root .og-top .sv-grid{grid-template-columns:minmax(0,1fr)!important;justify-items:center!important;text-align:center!important}
+html body #kd-root .og-top .sv-grid>div:first-child{max-width:900px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
+html body #kd-root .dv-top.ms-h2{grid-template-columns:minmax(0,1fr)!important;justify-items:center!important;text-align:center!important;gap:clamp(30px,4vw,52px)!important}
+html body #kd-root .dv-top.ms-h2 .ms-hw{max-width:900px!important;margin:0 auto!important;display:flex;flex-direction:column;align-items:center}
+html body #kd-root .dv-top.ms-h2 .ms-cine{width:min(1080px,100%)!important;margin:0 auto!important}
+html body #kd-root .dv-top.ms-h2 .sv-lead{margin-left:auto!important;margin-right:auto!important}
+@media(max-width:700px){.ms-g5{font-size:13px;padding:7px 12px 7px 9px}.ms-g5 b{font-size:15px}}

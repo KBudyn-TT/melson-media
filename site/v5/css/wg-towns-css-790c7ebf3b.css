@@ -1,0 +1,13 @@
+
+#kd-root .ms-towns{margin-top:clamp(28px,3.4vw,44px)!important;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))!important;gap:14px!important;counter-reset:t}
+#kd-root .ms-towns a{position:relative;overflow:hidden;display:grid!important;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;padding:16px 16px 16px 14px!important;border-radius:18px!important;background:#fff!important;border:1px solid rgba(31,36,33,.09)!important;box-shadow:0 14px 30px -26px rgba(31,36,33,.6);transition:transform .45s cubic-bezier(.34,1.5,.64,1),border-color .3s,box-shadow .3s!important}
+#kd-root .ms-towns a::before{content:"";width:40px;height:40px;border-radius:12px;background:#F3EFE6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F2421' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5' fill='%23E2A23B' stroke='none'/%3E%3C/svg%3E") center/22px no-repeat;transition:background-color .3s,transform .45s cubic-bezier(.34,1.5,.64,1)}
+#kd-root .ms-towns a span{font:700 16px/1.15 Geist,system-ui,sans-serif!important;letter-spacing:-.01em}
+#kd-root .ms-towns small{display:block;margin-top:4px;font:500 11px/1 "Geist Mono",ui-monospace,monospace!important;letter-spacing:.16em;color:#A85A34;opacity:1!important}
+#kd-root .ms-towns a i{font-style:normal;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#F3EFE6;transition:transform .4s,background .3s,color .3s}
+#kd-root .ms-towns a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:#E2A23B;transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+#kd-root .ms-towns a:hover{transform:translateY(-4px)!important;border-color:rgba(226,162,59,.7)!important;box-shadow:0 24px 40px -26px rgba(31,36,33,.55)}
+#kd-root .ms-towns a:hover::before{background-color:#E2A23B;transform:rotate(-8deg)}
+#kd-root .ms-towns a:hover::after{transform:scaleX(1)}
+#kd-root .ms-towns a:hover i{background:#1F2421;color:#E2A23B;transform:translateX(3px)}
+#kd-root .sv-btns .wg-mail{display:inline-flex;align-items:center}

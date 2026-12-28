@@ -1,0 +1,169 @@
+/* MELSON · subpagina-overrides (bouw-typografie, logo, accenten) */
+.kk .logo__w,#kd-root .logo__w{font-family:'Archivo',system-ui,sans-serif!important;font-weight:800!important;font-stretch:118%;letter-spacing:.06em!important;font-style:normal!important;font-size:19px!important;line-height:1!important}
+.kk .logo__w b,#kd-root .logo__w b{font-weight:800!important}
+.kk .logo__s,#kd-root .logo__s{font-family:'Geist Mono',ui-monospace,monospace!important;font-style:normal!important;font-size:9.5px!important;letter-spacing:.16em!important;text-transform:uppercase;color:#C98A2A!important}
+.kk .logo .mk,#kd-root .logo .mk{width:40px!important;height:46px!important;color:#1F2421!important}
+.kk .hd.dark .logo .mk,.kk .ft .logo .mk,.kk .logo--l .mk{color:#F3EFE6!important}
+.ft__logo .mk{width:52px!important;height:60px!important}
+.menu__mk{width:22px;height:26px;color:#1F2421}
+#kd-root .kd-h,#kd-root h1,#kd-root h2,#kd-root .ft__h,#kd-root .h2{font-family:'Archivo',system-ui,sans-serif!important;font-stretch:112%;letter-spacing:-.022em!important;font-style:normal!important}
+#kd-root em,#kd-root .ft__h em{font-style:normal!important}
+#kd-root .ft__h em{color:#E2A23B;font-family:inherit!important}
+/* accent in titels: oker meetlat i.p.v. verfstreep */
+#kd-root .kd-h mark{color:#A85A34!important;white-space:normal}
+#kd-root .kd-h mark::before{top:auto!important;bottom:.04em!important;height:.13em!important;left:0!important;right:0!important;border-radius:2px!important;background:repeating-linear-gradient(90deg,#E2A23B 0 14px,#1F2421 14px 15px)!important;transform:scaleX(0) rotate(0)!important;transform-origin:left}
+#kd-root .kd-h.in mark::before,#kd-root .in .kd-h mark::before,#kd-root .kd-rv mark::before{transform:scaleX(1) rotate(0)!important;transition:transform 1s cubic-bezier(.2,.8,.2,1) .35s}
+/* label: werftag i.p.v. plakband */
+#kd-root .kd-tape{font-family:'Geist Mono',ui-monospace,monospace!important;font-size:11.5px!important;letter-spacing:.18em;text-transform:uppercase;color:#E2A23B!important;background:#1F2421!important;padding:8px 14px 7px 12px!important;transform:none!important;border-radius:3px;box-shadow:none!important;display:inline-flex!important;align-items:center;gap:10px}
+#kd-root .kd-tape::before{content:"";width:16px;height:8px;background:repeating-linear-gradient(135deg,#E2A23B 0 3px,#1F2421 3px 6px);border-radius:1px}
+/* bouwscène in de hero-kaart */
+#kd-root .dv-stage.ms-stage{background:radial-gradient(120% 90% at 50% 30%,#2A302C,#161A18);border-radius:22px;overflow:hidden;position:relative;min-height:440px;display:flex;align-items:center;justify-content:center}
+#kd-root .ms-stage .ms-scene{width:100%;height:100%}
+#kd-root .sv-band .kd-fan{display:none!important}
+#kd-root .ft__word span{font-family:'Archivo',system-ui,sans-serif!important;font-weight:800!important;font-stretch:125%;font-style:normal!important}
+#kd-root .ft__word .b{color:#E2A23B!important}
+
+.kk .ft__word{gap:0!important}
+
+#kd-root .dv-top .kd-h{font-size:clamp(36px,3.5vw,54px)!important;font-stretch:100%!important;line-height:1.04!important;overflow-wrap:normal;hyphens:manual}
+#kd-root .dv-top .kd-h mark{display:inline}
+#kd-root .dv-grid:not(:has(> .dv-stage)){grid-template-columns:minmax(0,900px)!important}
+
+/* volledige breedte, ook binnen een GHL-sectie met max-breedte */
+html,body{overflow-x:clip}
+.kk.kk-chrome,#kk{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;position:relative}
+/* MELSON menu: bouwplan in doorsnede. Donker, rasterlijnen, verdiepingen met peilmaten, laserlijn bij openen */
+.kk .menu.menu{background:#171B19!important;color:#F3EFE6;clip-path:inset(0 0 100% 0)!important;transition:clip-path .95s cubic-bezier(.77,0,.18,1)!important}
+.kk .menu.menu.on{clip-path:inset(0 0 0 0)!important}
+.kk .menu.menu::before{background:linear-gradient(rgba(226,162,59,.07) 1px,transparent 1px) 0 0/100% 48px,linear-gradient(90deg,rgba(226,162,59,.07) 1px,transparent 1px) 0 0/48px 100%,radial-gradient(120% 80% at 80% 100%,rgba(226,162,59,.10),transparent 60%)!important;opacity:1!important}
+.kk .menu.menu::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:#E2A23B;box-shadow:0 0 18px 3px rgba(226,162,59,.55);pointer-events:none;opacity:0;z-index:6}
+.kk .menu.menu.on::after{animation:msLaser 1s cubic-bezier(.77,0,.18,1) both}
+@keyframes msLaser{0%{top:0;opacity:1}85%{top:100%;opacity:1}100%{top:100%;opacity:0}}
+.kk .menu .menu__roll{display:none!important}
+.kk .menu .menu__img{display:none!important}
+.kk .menu .menu__wm{color:#E2A23B!important;opacity:.07!important;transform:none!important;right:3vw!important;bottom:-6vh!important;width:30vw!important}
+.kk .menu .menu__in{grid-template-columns:1.15fr .85fr!important;align-items:start}
+/* verdiepingen */
+.kk .menu .menu__nav{display:flex;flex-direction:column;border-bottom:3px solid #E2A23B;position:relative;padding-bottom:0}
+.kk .menu .menu__nav::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:8px;background:repeating-linear-gradient(135deg,rgba(226,162,59,.55) 0 2px,transparent 2px 7px)}
+.kk .menu .menu__nav a{display:grid!important;grid-template-columns:84px 1fr auto;align-items:center;gap:0 14px;padding:13px 10px 13px 0!important;border-top:1px dashed rgba(243,239,230,.16);
+  font-family:'Archivo',system-ui,sans-serif!important;font-weight:800!important;font-stretch:112%;text-transform:uppercase;letter-spacing:-.01em!important;font-size:clamp(26px,3.3vw,48px)!important;line-height:1!important;color:#F3EFE6!important;position:relative;overflow:hidden}
+.kk .menu .menu__nav a::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(226,162,59,.13) 0 2px,transparent 2px 9px);transform:scaleY(0);transform-origin:bottom;transition:transform .45s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.kk .menu .menu__nav a:hover::before,.kk .menu .menu__nav a:focus-visible::before{transform:none}
+.kk .menu .menu__nav a::after{display:none!important}
+.kk .menu .menu__nav a small{font:500 0/1 'Geist Mono',ui-monospace,monospace!important;color:transparent!important;width:auto!important;position:relative}
+.kk .menu .menu__nav a small::after{font-size:11px;letter-spacing:.12em;color:#E2A23B;display:inline-flex;align-items:center;gap:6px}
+.kk .menu .menu__nav a:nth-child(1) small::after{content:"▾ +15,00"}
+.kk .menu .menu__nav a:nth-child(2) small::after{content:"▾ +12,00"}
+.kk .menu .menu__nav a:nth-child(3) small::after{content:"▾ +9,00"}
+.kk .menu .menu__nav a:nth-child(4) small::after{content:"▾ +6,00"}
+.kk .menu .menu__nav a:nth-child(5) small::after{content:"▾ +3,00"}
+.kk .menu .menu__nav a:nth-child(6) small::after{content:"▾ ±0,00"}
+.kk .menu .menu__nav a .menu__sw{display:none!important}
+.kk .menu .menu__nav a span{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#F3EFE6!important;transform:translateY(110%);transition:transform .8s cubic-bezier(.22,1,.36,1),color .3s!important;font-style:normal!important}
+.kk .menu .menu__nav a:hover span,.kk .menu .menu__nav a:focus-visible span{color:#E2A23B!important}
+.kk .menu.on .menu__nav a span{transform:none}
+/* gebouw groeit van de grond naar boven */
+.kk .menu.on .menu__nav a:nth-child(6) span{transition-delay:.25s!important}
+.kk .menu.on .menu__nav a:nth-child(5) span{transition-delay:.31s!important}
+.kk .menu.on .menu__nav a:nth-child(4) span{transition-delay:.37s!important}
+.kk .menu.on .menu__nav a:nth-child(3) span{transition-delay:.43s!important}
+.kk .menu.on .menu__nav a:nth-child(2) span{transition-delay:.49s!important}
+.kk .menu.on .menu__nav a:nth-child(1) span{transition-delay:.55s!important}
+.kk .menu .menu__nav a .menu__meta{font:500 11px/1.2 'Geist Mono',ui-monospace,monospace!important;letter-spacing:.14em;color:rgba(243,239,230,.5)!important;text-transform:uppercase;text-align:right}
+.kk .menu .menu__nav a:hover .menu__meta{color:#F3EFE6!important}
+.kk .menu .menu__nav a .menu__chip,.kk .menu .menu__go{display:none!important}
+.kk .menu .menu__nav a:hover{padding-left:0!important}
+/* zijkolommen = materiaallijst */
+.kk .menu .menu__side{padding-top:8px}
+.kk .menu .menu__svc small,.kk .menu .menu__here small{color:#E2A23B!important;font-family:'Geist Mono',ui-monospace,monospace!important;letter-spacing:.16em;font-size:11px!important}
+.kk .menu .menu__svc small::before,.kk .menu .menu__here small::before{background:#E2A23B!important}
+.kk .menu .menu__svc a{color:rgba(243,239,230,.86)!important;border-bottom:1px solid rgba(243,239,230,.1)!important;font-size:15px!important;position:relative;transition:color .25s,padding .35s cubic-bezier(.22,1,.36,1)!important}
+.kk .menu .menu__svc a:hover,.kk .menu .menu__svc a:focus-visible{color:#E2A23B!important;padding-left:14px!important}
+.kk .menu .menu__svc a::before{content:"";position:absolute;left:0;top:50%;width:8px;height:1.5px;background:#E2A23B;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.kk .menu .menu__svc a:hover::before{transform:none}
+.kk .menu .menu__svc a.menu__all{color:#E2A23B!important;border-bottom:0!important}
+.kk .menu .menu__here a{color:#F3EFE6!important;border-color:rgba(243,239,230,.22)!important;background:transparent!important}
+.kk .menu .menu__here a:hover{border-color:#E2A23B!important;color:#E2A23B!important}
+.kk .menu .menu__f,.kk .menu .menu__f a{color:rgba(243,239,230,.8)!important}
+.kk .menu .menu__f .btn{background:#E2A23B!important;color:#1F2421!important}
+.kk .menu .menu__mk{color:#F3EFE6}
+/* header boven het open menu */
+.kk.ms-mo .hd .logo .mk{color:#F3EFE6!important}
+.kk.ms-mo .hd .logo__w{color:#F3EFE6!important}
+.kk.ms-mo .hd .menu-b{background:#E2A23B!important;color:#1F2421!important}
+.kk.ms-mo .hd nav,.kk.ms-mo .hd .hd__nav{opacity:0;pointer-events:none}
+@media (max-width:900px){.kk .menu .menu__in{grid-template-columns:1fr!important}.kk .menu .menu__nav a{grid-template-columns:62px 1fr;font-size:clamp(24px,7vw,36px)!important}.kk .menu .menu__nav a .menu__meta{display:none}}
+@media (prefers-reduced-motion:reduce){.kk .menu.menu,.kk .menu .menu__nav a span{transition:none!important}.kk .menu.menu.on::after{animation:none}}
+.kk .menu .menu__side .menu__img,.kk .menu #menuFrame,.kk .menu .menu__cap{display:none!important}
+.kk .menu .menu__svc a{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+/* taalkeuze + knop in de header leesbaar op het donkere menu */
+.kk.ms-mo .hd .lang button{color:#F3EFE6!important;background:transparent!important}
+.kk.ms-mo .hd .lang button.on{box-shadow:inset 0 -2px 0 #E2A23B!important}
+.kk.ms-mo .hd .btn--ink{background:#F3EFE6!important;color:#1F2421!important}
+.kk .menu .menu__nav a small::after{white-space:nowrap}
+.kk.ms-mo .hd,.kk.ms-mo .hd.scrolled,.kk.ms-mo .hd.is-s{background:#171B19!important;box-shadow:none!important;border-color:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.kk.ms-mo .hd::before,.kk.ms-mo .hd::after{opacity:0!important}
+@media (max-width:900px){.kk .menu .menu__nav a{grid-template-columns:78px 1fr!important}.kk .menu .menu__nav a small::after{font-size:10.5px}}
+/* header-logo: kleiner en gecentreerd, niet tegen de bovenrand */
+.kk .hd .logo{display:flex!important;align-items:center!important;align-self:center!important;margin-top:2px!important}
+.kk .hd .logo .mk{width:34px!important;height:39px!important}
+/* footer: MELSON als één woord in pixelcellen, zoals het huis in het logo */
+.kk .ft__word.ft__word--px{display:block!important;width:min(1240px,92vw)!important;margin:clamp(50px,7vw,96px) auto 28px!important;font-size:0!important;line-height:0!important}
+.kk .ft__word--px .ft__px{display:block;width:100%;height:auto}
+@keyframes ftPx{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.kk .ft__word--px .ft__px rect{animation:none}}
+
+
+/* ===== MELSON knoppensysteem =====
+   primair  = oker, donkere tekst  → hover: donker (op licht) / kalk (op donker)
+   secundair = rand, geen vulling  → hover: gevuld */
+html body .kk .hd .btn--ink{background:#E2A23B!important;color:#1F2421!important;box-shadow:none!important;transition:background .25s,color .25s!important}
+html body .kk .hd .btn--ink *{color:inherit!important}
+html body .kk .hd .btn--ink .dot{background:#1F2421!important}
+html body .kk .hd .btn--ink::before,html body .kk .hd .menu-b::before{display:none!important}
+html body .kk .hd .btn--ink:hover{background:#1F2421!important;color:#F3EFE6!important}
+html body .kk .hd .btn--ink:hover .dot{background:#E2A23B!important}
+html body .kk .hd .menu-b{background:transparent!important;color:#1F2421!important;box-shadow:inset 0 0 0 1.5px rgba(31,36,33,.35)!important;transition:background .25s,color .25s,box-shadow .25s!important}
+html body .kk .hd .menu-b span,html body .kk .hd .menu-b i{color:inherit!important}
+html body .kk .hd .menu-b:hover{background:#1F2421!important;color:#F3EFE6!important;box-shadow:inset 0 0 0 1.5px #1F2421!important}
+/* header op donker (hero, donkere secties, open menu) */
+html body .kk .hd.dark .btn--ink:hover,html body .kk.ms-mo .hd .btn--ink:hover{background:#F3EFE6!important;color:#1F2421!important}
+html body .kk .hd.dark .btn--ink:hover .dot,html body .kk.ms-mo .hd .btn--ink:hover .dot{background:#E2A23B!important}
+html body .kk .hd.dark .menu-b,html body .kk.kk.ms-mo .hd .menu-b{color:#F3EFE6!important;box-shadow:inset 0 0 0 1.5px rgba(243,239,230,.45)!important;background:transparent!important}
+html body .kk .hd.dark .menu-b:hover,html body .kk.kk.ms-mo .hd .menu-b:hover{background:#F3EFE6!important;color:#1F2421!important;box-shadow:inset 0 0 0 1.5px #F3EFE6!important}
+html body .kk.ms-mo .hd .btn--ink{background:#E2A23B!important;color:#1F2421!important}
+html body .kk.ms-mo .hd .btn--ink:hover{background:#F3EFE6!important;color:#1F2421!important}
+/* knop onderaan in het open menu = primair */
+html body .kk .menu .menu__f .btn{background:#E2A23B!important;color:#1F2421!important;transition:background .25s,color .25s!important}
+html body .kk .menu .menu__f .btn::before{display:none!important}
+html body .kk .menu .menu__f .btn *{color:inherit!important}
+html body .kk .menu .menu__f .btn .dot{background:#1F2421!important}
+html body .kk .menu .menu__f .btn:hover{background:#F3EFE6!important;color:#1F2421!important}
+
+/* header boven de hero: geen donkere balk, zachte verloop-schaduw */
+html body .kk .hd.dark::before{background:linear-gradient(180deg,rgba(15,18,16,.72),rgba(15,18,16,.35) 60%,transparent)!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html body .kk .hd.dark .hd__nav,html body .kk .hd.dark nav.hd__nav{background:rgba(20,24,22,.55)!important;-webkit-backdrop-filter:blur(14px)!important;backdrop-filter:blur(14px)!important;box-shadow:inset 0 0 0 1px rgba(243,239,230,.12)!important}
+.kk .menu__left{display:flex;flex-direction:column;gap:34px;min-width:0}
+.kk .menu__nl{border:1px solid rgba(226,162,59,.35);border-radius:16px;padding:18px 18px 16px;background:linear-gradient(135deg,rgba(226,162,59,.08),rgba(226,162,59,0) 60%);position:relative;max-width:620px}
+.kk .menu__nl::before{content:"";position:absolute;left:18px;top:-1px;width:54px;height:3px;background:#E2A23B;border-radius:0 0 3px 3px}
+.kk .menu__nl b{display:block;font:800 18px/1.15 Archivo,system-ui,sans-serif;color:#F3EFE6;letter-spacing:.01em;text-transform:uppercase;margin-bottom:4px}
+.kk .menu__nl p{margin:0 0 12px;font-size:13.5px;color:rgba(243,239,230,.65);line-height:1.45}
+.kk .menu__nl .nl-r{display:flex;gap:8px}
+.kk .menu__nl input[type=email]{flex:1;min-width:0;height:44px;border-radius:10px;border:1px solid rgba(243,239,230,.2);background:rgba(243,239,230,.06);color:#F3EFE6;padding:0 14px;font:500 14px Geist,system-ui,sans-serif;outline:none;transition:border-color .2s}
+.kk .menu__nl input[type=email]::placeholder{color:rgba(243,239,230,.4)}
+.kk .menu__nl input[type=email]:focus{border-color:#E2A23B}
+.kk .menu__nl button{height:44px;padding:0 16px;border:0;border-radius:10px;background:#E2A23B;color:#1F2421;font:700 14px Geist,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.kk .menu__nl button:focus-visible{outline:2px solid #F3EFE6;outline-offset:2px}
+.kk .menu__nl label.nl-c{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:11.5px;color:rgba(243,239,230,.55);line-height:1.4;cursor:pointer}
+.kk .menu__nl label.nl-c input{margin-top:2px;accent-color:#E2A23B}
+.kk .menu__nl label.nl-c a{color:#E2A23B}
+.kk .menu__nl .nl-slot{min-height:58px;border:1px dashed rgba(243,239,230,.22);border-radius:12px}
+.kk .menu__nl .nl-slot:not(:empty){border:0;min-height:0}
+.kk .menu__nl p{margin-bottom:12px}
+/* "Op de homepage": label erboven, tags eronder op één lijn */
+.kk .menu .menu__here{display:flex!important;flex-wrap:wrap!important;align-items:center;gap:10px 8px!important;overflow:visible!important}
+.kk .menu .menu__here small{flex:0 0 100%!important;width:100%!important;margin:0!important}
+.kk .menu .menu__here a{flex:none;white-space:nowrap;padding:6px 11px!important;font-size:12.5px!important}
+.kk .menu .menu__here{flex-wrap:wrap!important}
+@media (min-width:901px){.kk .menu .menu__here{flex-wrap:nowrap!important;row-gap:0!important}.kk .menu .menu__here small{position:absolute!important;top:-24px;left:0}.kk .menu .menu__here{position:relative!important;margin-top:24px!important}}
