@@ -1,1 +1,14 @@
 /* MELSON live-fixes: wordt geladen door alle pagina's */
+/* 28/12 · header krijgt een volle achtergrond zodra je scrolt (ook op donkere secties) */
+html body #kk .hd.hd.dark.solid::before,html body .kk .hd.hd.dark.solid::before{background:rgba(20,24,22,.94)!important;box-shadow:0 1px 0 rgba(243,239,230,.08)!important;opacity:1!important;-webkit-backdrop-filter:blur(14px) saturate(1.2)!important;backdrop-filter:blur(14px) saturate(1.2)!important}
+html body #kk .hd.hd.dark.solid:not(.mopen),html body .kk .hd.hd.dark.solid:not(.mopen){background:transparent!important}
+@media (max-width:900px),(hover:none){
+ html body #kk .hd.hd.dark.solid::before,html body .kk .hd.hd.dark.solid::before{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(20,24,22,.97)!important}
+ html body #kk .hd.solid:not(.dark)::before,html body .kk .hd.solid:not(.dark)::before{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(243,241,236,.97)!important}
+ /* materialen-band: geen schuin-effect per frame tijdens scrollen (gsm schilderde anders te laat = wit scherm) */
+ html body #kk #lint{--sk:0!important;contain:paint}
+ html body #kk .lint__row--a .mt,html body #kk .lint__row--a .chip,html body #kk .lint__row--b .wd i{transition:none!important}
+ html body #kk .lint__tr{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+}
+/* contrast: link "Lees de bouwgidsen" */
+html body .sv-gl{color:#5C615C!important}
