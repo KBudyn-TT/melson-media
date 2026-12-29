@@ -104,3 +104,7 @@ html body footer.ft .nf-h,html body footer.ft .nf-fol__h,html body footer.ft .nf
 html body footer.ft .nf-lead,html body footer.ft .nf-cta__l p,html body footer.ft .nf-fol__l p,html body footer.ft .nf-nl__l p{margin-left:0!important;margin-right:auto!important;text-align:left!important}
 html body footer.ft .nf-ct{text-align:left!important;align-items:flex-start!important}
 }
+/* 29/12 · plaatsbezoek: checklist- en agendakaartje zweven niet meer (tekst wiebelde mee) */
+html body .p2-art .p2-card,html body .p2-art .p2-cal{animation:none!important;translate:none!important}
+/* 29/12 · bedankpagina: kalender komt één keer binnen en blijft dan stil staan */
+html body .b3-cal{animation:b3-cal .8s .25s cubic-bezier(.34,1.45,.64,1) both!important}
