@@ -39,3 +39,15 @@ var a=document.querySelector('a[href*="studio-app"]');var row=a&&a.parentElement
 var w=document.querySelector('#studio-app .dhs-wrap');if(w)w.insertBefore(note('ms-dev-note--app'),w.firstChild)}
 if(document.readyState==='loading')addEventListener('DOMContentLoaded',put);else put();
 }catch(e){}})();
+/* ms-cal: kalender-widget mee laten groeien (iframe-resizer na lazy-load) */
+(function(){try{
+var S='iframe[src*="widget/booking"],iframe[data-ms-src*="widget/booking"],iframe[data-src*="widget/booking"]';
+function go(f){if(f.__msRs||f.iFrameResizer||!f.getAttribute('src')||typeof window.iFrameResize!=='function')return false;
+ f.__msRs=1;try{window.iFrameResize({log:false,checkOrigin:false,warningTimeout:0},f)}catch(e){}return true}
+function hook(f){if(f.__msH)return;f.__msH=1;
+ if(f.getAttribute('src')){var u=f.getAttribute('src');if(go(f)){f.src='about:blank';setTimeout(function(){f.src=u},50)}}
+ else new MutationObserver(function(m,o){if(f.getAttribute('src')){o.disconnect();go(f)}}).observe(f,{attributes:true,attributeFilter:['src']})}
+function all(){document.querySelectorAll(S).forEach(hook)}
+function wait(n){if(typeof window.iFrameResize==='function')all();else if(n<40)setTimeout(function(){wait(n+1)},250)}
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(){wait(0)});else wait(0);
+}catch(e){}})();
