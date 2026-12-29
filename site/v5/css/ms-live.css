@@ -90,3 +90,17 @@ html body .pv-art:has(.av-doc){animation:msAvFloat 6s ease-in-out infinite;trans
 
 /* 29/12 · 404-pagina: bord "pagina niet gevonden" staat stil */
 html body .nf5 .sg{animation:none!important}
+
+/* 29/12 · 404-pagina: busje rijdt vooruit de werf op i.p.v. zijwaarts te schuiven */
+html body .nf5 .vn{animation:msVanIn 11s cubic-bezier(.25,.6,.3,1) infinite!important}
+@keyframes msVanIn{0%{transform:translate(121px,70px);opacity:0}5%{opacity:1}16%,90%{transform:none;opacity:1}100%{transform:none;opacity:0}}
+@media (prefers-reduced-motion:reduce){html body .nf5 .vn{animation:none!important}}
+/* 29/12 · footer-CTA, "Volg ons" en wekelijkse mail: tekst links uitgelijnd (desktop) */
+@media (min-width:761px){
+html body footer.ft .wrap.nf{text-align:left!important}
+html body footer.ft .nf-cta__l,html body footer.ft .nf-fol__l,html body footer.ft .nf-nl__l{text-align:left!important;align-items:flex-start!important;justify-items:start!important}
+html body footer.ft .nf-eye{margin-left:0!important;margin-right:auto!important;justify-content:flex-start!important}
+html body footer.ft .nf-h,html body footer.ft .nf-fol__h,html body footer.ft .nf-nl__h{text-align:left!important;margin-left:0!important}
+html body footer.ft .nf-lead,html body footer.ft .nf-cta__l p,html body footer.ft .nf-fol__l p,html body footer.ft .nf-nl__l p{margin-left:0!important;margin-right:auto!important;text-align:left!important}
+html body footer.ft .nf-ct{text-align:left!important;align-items:flex-start!important}
+}
