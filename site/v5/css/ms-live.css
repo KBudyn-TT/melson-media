@@ -81,3 +81,12 @@ html body .sv-gl{color:#5C615C!important}
  html body #kk section.intro .fact>span{font-size:10.5px!important;line-height:1.2!important;display:block}
 }
 @media (max-width:360px){html body #kk section.intro .fact>span{font-size:9.5px!important;overflow-wrap:anywhere}}
+
+/* 29/12 · algemene voorwaarden: offerte-kaartje zweeft als één geheel (tekst binnenin beweegt niet meer apart) */
+html body .pv-art .av-doc{animation:none!important;translate:none!important}
+html body .pv-art:has(.av-doc){animation:msAvFloat 6s ease-in-out infinite;transform:translate3d(0,0,0);will-change:transform;backface-visibility:hidden}
+@keyframes msAvFloat{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-6px,0)}}
+@media (prefers-reduced-motion:reduce){html body .pv-art:has(.av-doc){animation:none!important}}
+
+/* 29/12 · 404-pagina: bord "pagina niet gevonden" staat stil */
+html body .nf5 .sg{animation:none!important;transform:none!important}
