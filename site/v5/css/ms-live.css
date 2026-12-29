@@ -53,3 +53,31 @@ html body #kk #mhV.ms-wait{filter:none!important}
 @media (min-width:768px){.ms-dev-note{display:none!important}}
 /* contrast: link "Lees de bouwgidsen" */
 html body .sv-gl{color:#5C615C!important}
+/* 29/12 · gsm: verhaaltekst "Van afbraak en leidingen…" blijft weer staan (pin) tot alle woorden en kaartjes klaar zijn */
+@media (max-width:760px){
+ html body #kk section.intro{height:250vh!important;height:250svh!important;padding:0!important}
+ html body #kk section.intro .intro__pin{position:-webkit-sticky!important;position:sticky!important;top:0!important;height:100vh!important;height:100svh!important;padding:70px 0 100px!important;display:flex!important;align-items:center!important;overflow:hidden!important;box-sizing:border-box}
+ html body #kk section.intro .intro__pin>.wrap{width:100%}
+ html body #kk section.intro .eyebrow{margin-bottom:0}
+ html body #kk section.intro #over .intro__p,html body #kk #over.intro .intro__p{font-size:min(7.8vw,4.3svh)!important;line-height:1.2!important;margin-top:20px!important;letter-spacing:-.045em}
+ html body #kk section.intro .words .w{opacity:calc(.12 + .88 * var(--v,0))!important;filter:blur(calc((1 - var(--v,0)) * 2px))!important}
+ html body #kk section.intro .w--k::before{transform:scaleX(var(--v,0)) rotate(-1deg)!important}
+ html body #kk section.intro .facts{margin-top:18px!important;gap:9px!important;opacity:0!important;transform:translateY(26px)!important;transition:opacity .7s ease,transform .7s ease!important}
+ html body #kk section.intro .facts.show{opacity:1!important;transform:none!important}
+ html body #kk section.intro .fact{padding:40px 12px 10px!important;border-radius:12px!important}
+ html body #kk section.intro .fact::before{height:28px!important}
+ html body #kk section.intro .fact::after{top:8px!important;width:11px!important;height:11px!important;margin-left:-5.5px!important}
+ html body #kk section.intro .fact b{font-size:30px!important;line-height:1!important}
+ html body #kk section.intro .fact>span{font-size:13px!important;line-height:1.25!important}
+ html body #kk section.intro .intro__bar{display:block!important;bottom:86px!important;height:6px!important}
+}
+@media (max-width:760px) and (max-height:700px){
+ html body #kk section.intro .intro__pin{padding:64px 0 92px!important}
+ html body #kk section.intro .facts{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important}
+ html body #kk section.intro .fact{padding:26px 6px 8px!important;border-radius:10px!important;min-height:0!important}
+ html body #kk section.intro .fact::before{height:18px!important}
+ html body #kk section.intro .fact::after{top:4px!important;width:9px!important;height:9px!important;margin-left:-4.5px!important}
+ html body #kk section.intro .fact b{font-size:22px!important}
+ html body #kk section.intro .fact>span{font-size:10.5px!important;line-height:1.2!important;display:block}
+}
+@media (max-width:360px){html body #kk section.intro .fact>span{font-size:9.5px!important;overflow-wrap:anywhere}}
