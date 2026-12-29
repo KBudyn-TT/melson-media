@@ -51,3 +51,9 @@ function all(){document.querySelectorAll(S).forEach(hook)}
 function wait(n){if(typeof window.iFrameResize==='function')all();else if(n<40)setTimeout(function(){wait(n+1)},250)}
 if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(){wait(0)});else wait(0);
 }catch(e){}})();
+
+/* 29/12 · woonkamer-animatie: deur niet meer achter de zetel (deur naar de rechtermuur, naast het raam) */
+(function(){try{var OD="-64.4,37.6 -90.9,52.9 -90.9,-18.5 -64.4,-33.8",ND="25.0,14.9 51.5,30.1 51.5,-41.3 25.0,-56.5",OK="-86.5,18.1 -88.8,19.4 -88.8,17.1 -86.5,15.7",NK="47.0,-4.7 49.3,-3.3 49.3,-5.7 47.0,-7.1";
+function fix(){document.querySelectorAll('svg.ms-iso').forEach(function(s){if(s.__msDoor)return;if(!s.querySelector('polygon[fill="#F9F3E5"]'))return;s.__msDoor=1;s.querySelectorAll('polygon').forEach(function(p){var v=p.getAttribute('points');if(v===OD)p.setAttribute('points',ND);else if(v===OK)p.setAttribute('points',NK)})})}
+fix();if(document.readyState==='loading')addEventListener('DOMContentLoaded',fix);addEventListener('load',fix);setTimeout(fix,1500);
+}catch(e){}})();
