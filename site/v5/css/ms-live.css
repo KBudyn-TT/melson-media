@@ -89,4 +89,4 @@ html body .pv-art:has(.av-doc){animation:msAvFloat 6s ease-in-out infinite;trans
 @media (prefers-reduced-motion:reduce){html body .pv-art:has(.av-doc){animation:none!important}}
 
 /* 29/12 · 404-pagina: bord "pagina niet gevonden" staat stil */
-html body .nf5 .sg{animation:none!important;transform:none!important}
+html body .nf5 .sg{animation:none!important}
